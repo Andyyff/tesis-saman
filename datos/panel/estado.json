@@ -1,11 +1,11 @@
 {
- "corrida": "2026-11-28T07:19:38-03:00",
+ "corrida": "2026-11-28T15:54:06-03:00",
  "fecha": "2026-11-28",
  "camaras": {
   "top": {
-   "nexlab": 64,
-   "ultima_foto": "2026-11-28T07:19:26-03:00",
-   "procesadas": 64
+   "nexlab": 105,
+   "ultima_foto": "2026-11-28T11:52:44-03:00",
+   "procesadas": 105
   },
   "left": {
    "nexlab": 0,
