@@ -149,7 +149,7 @@ const MODELOS = {
     "Busca el mango verde de la palanca por color y forma.",
     "Ubica el mango sobre la curva que recorre la palanca y lo pasa a la escala 0-10 con la calibración: apertura = 0,02909 × posición + 8,9553.",
     "Si el mango no se ve, está tapado o el color no sirve, no inventa: deja el dato vacío con el motivo."] },
-  left: { titulo: "Left: distancia de las pesas (mm) y ángulo de la palanca", img: "modelos/1-modelo-left/01-como-funciona.png", pasos: [
+  left: { titulo: "Left: distancia de las pesas (mm) y ángulo de la palanca", img: "modelos/1-modelo-left/explicacion_left.jpg", pasos: [
     "Alinea la foto contra una referencia (solo correr y girar: la cámara está atornillada).",
     "Encuentra cada varilla buscando el patrón repetido de la rosca (una hendidura cada 10 mm).",
     "Ubica el tapón verde (por color) y la pesa (por color y porque tapa la barra).",
@@ -294,7 +294,7 @@ async function cargarOperacion() {
 const TECNICO = {
   top: [
     ["Herramientas", "Python con OpenCV (procesamiento de imagen) y NumPy. Sin entrenamiento: reglas geométricas y de color calibradas con fotos reales."],
-    ["Alineación", "Se buscan puntos característicos (ORB) en la foto y en una foto de referencia (02/09/2026) y se calcula el corrimiento, giro y escala que las superpone (RANSAC descarta coincidencias falsas). Se excluye la zona de la palanca y la tapa con arroz, que cambian. Si la cámara se movió más de 40 px, 1,5° o 3 % de escala, se rechaza; si no se puede alinear, se usa la alineación de una foto vecina (hasta 3 h)."],
+    ["Alineación", "Se buscan puntos característicos (ORB) en la foto y en una foto de referencia (02/09/2026) y se calcula el corrimiento, giro y escala que las superpone (RANSAC descarta coincidencias falsas). Se excluye la zona de la palanca y la tapa con arroz, que cambian. Si la cámara se movió más de 40 px, 1,5° o 3 % de escala, se rechaza; si no se puede alinear, se usa la alineación de una foto vecina (hasta 3 h). Los puntos que más se usan caen sobre el reflector de abajo y la estructura de la izquierda. En noviembre se probó anclar solo en el tubo y partes fijas: alinea muchas menos fotos (25 a 29 de 67, contra 65) y donde alinean las dos el mango cambia apenas 1,2 px (0,04 unidades), así que se mantuvo."],
     ["Corrección de color", "Balance de blancos usando el disco blanco de la tapa como referencia: así el verde del mango se reconoce aunque la luz cambie. Si el tinte de la cámara es extremo (foto verde o violeta irrecuperable), no se mide."],
     ["Mango", "Mancha verde (color Lab: a* < −25, b* > 5) de 200 a 2.000 píxeles, sobre la curva que recorre el mango. Esa curva (x = a·y² + b·y + c) se ajustó con 657 fotos de 4 días; las fotos se apartan de ella 0,7 px de mediana."],
     ["Calibración 0-10", "apertura = 0,02909 × posición + 8,9553 (1 unidad = 34,4 px a lo largo de la curva). Es una recta ajustada con 682 fotos de 4 días que cubren toda la escala, de válvula cerrada (0, verificado a ojo) a 9,5, contra el valor que daba el sistema de control actual, descartando sus errores groseros. Validación dejando un día afuera: error típico 0,07 a 0,17 (95 % de las fotos con error ≤ 0,30). Desde la v3.1, un valor menor a 0 se informa 0 (válvula cerrada)."],
