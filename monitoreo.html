@@ -309,10 +309,10 @@ const TECNICO = {
   ],
   amp: [
     ["Herramientas", "Python con OpenCV y scikit-learn (aprendizaje automático para reconocer dígitos)."],
-    ["Preparación", "La foto se gira 180° y se alinea contra una referencia fija (puntos ORB + RANSAC). Si la sala está a oscuras no se puede alinear: con la máquina apagada se informa 0."],
+    ["Preparación", "La foto sale de la cámara dada vuelta: se gira 180° (también para mostrarla en esta página) y se alinea contra una referencia fija (puntos ORB + RANSAC). Si la sala está a oscuras no se puede alinear: con la máquina apagada se informa 0."],
     ["Lectura de dígitos", "Se recortan los 12 dígitos (3 fases × 4). Cada uno se lee con un clasificador entrenado con dígitos etiquetados (HOG: histograma de bordes + SVM) y se confirma con la evidencia física de los 7 segmentos encendidos. Varios lectores votan; si no hay acuerdo suficiente, no se da un número."],
-    ["Punto decimal", "Se detecta mirando la foto, no por el tamaño del número."],
-    ["Precisión medida", "En 3.093 lecturas de 5 días verificadas a ojo: responde el 93 % y acierta el 99,7 % de las veces que responde."],
+    ["Punto decimal (V11)", "Regla física del display, aportada por Latitud: si el primer dígito no es 1, el formato es siempre XX.XX; si es 1, el detector visual del punto decide entre XX.XX y XXX.X. Así no puede salir un valor imposible como 988.9 en vez de 98.89."],
+    ["Precisión medida", "En 3.093 lecturas de 5 días verificadas a ojo: responde el 93 % y acierta el 99,76 % de las veces que responde (V11; la V10 acertaba el 99,69 %)."],
   ],
 };
 const GENERAL = [
@@ -411,7 +411,14 @@ function mostrarFoto() {
       return `<div class="var"><div class="n">${m.nombre || x.variable}</div>${valor}` +
         (desc ? `<div class="v no" style="font-size:13px">No llega al panel: ${desc}</div>` : "") +
         `${x.detalle ? `<div class="d">Nota del modelo: ${x.detalle}</div>` : ""}</div>`;
-    }).join("") + `<p class="ayuda"><a href="${urlFoto(f.archivo)}" target="_blank">Abrir la foto original</a></p>`;
+    }).join("") + `<p class="ayuda"><a href="#" id="abrir">Abrir la foto en grande</a></p>`;
+}
+function abrirGrande(e) {               // en otra pestaña, derecha (la de amp viene dada vuelta)
+  e.preventDefault();
+  const f = vista[i], giro = cam === "amp" ? "rotate(180deg)" : "none";
+  const w = window.open("", "_blank");
+  w.document.write(`<title>${f.archivo}</title><body style="margin:0;background:#111;display:flex;justify-content:center">` +
+    `<img src="${urlFoto(f.archivo)}" style="max-width:100%;transform:${giro}"></body>`);
 }
 function mover(d) { if (vista.length) { i = (i + d + vista.length) % vista.length; mostrarFoto(); } }
 
@@ -430,6 +437,7 @@ document.getElementById("filtro-alertas").addEventListener("change", pintarAlert
 document.getElementById("dia").addEventListener("change", cargarDia);
 document.getElementById("filtro").addEventListener("change", filtrar);
 document.getElementById("motivo").addEventListener("change", filtrar);
+document.getElementById("lectura").addEventListener("click", e => { if (e.target.id === "abrir") abrirGrande(e); });
 document.getElementById("img").addEventListener("click", e => {      // zoom donde se hizo clic
   const img = e.currentTarget, r = img.getBoundingClientRect();
   let x = e.clientX - r.left, y = e.clientY - r.top;

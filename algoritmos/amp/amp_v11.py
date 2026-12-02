@@ -1,10 +1,10 @@
-"""AMP V10 congelado — inferencia portable.
+"""AMP V11 congelado — inferencia portable.
 
 Entrada: fotografía ORIGINAL AMP (`input_img_path`).
 Salida: una lectura por F1/F2/F3, o NO_VALIDO cuando la evidencia no alcanza.
 
 Este módulo NO reentrena nada. Carga los modelos congelados desde
-`model/amp_v10_bundle.joblib`.
+`model/amp_v11_bundle.joblib`.
 """
 from __future__ import annotations
 
@@ -95,12 +95,12 @@ def decimal_feature(im: np.ndarray, row, col) -> np.ndarray:
     return cv2.resize(q,(12,15),interpolation=cv2.INTER_AREA).ravel().astype(np.float32)
 
 
-class AMPV10:
-    """Modelo AMP V10 congelado y listo para inferencia."""
+class AMPV11:
+    """Modelo AMP V11 congelado y listo para inferencia."""
 
     def __init__(self, bundle_path: str | Path | None = None):
         if bundle_path is None:
-            bundle_path=Path(__file__).resolve().parent/'model'/'amp_v10_bundle.joblib'
+            bundle_path=Path(__file__).resolve().parent/'model'/'amp_v11_bundle.joblib'
         self.bundle_path=Path(bundle_path)
         b=joblib.load(self.bundle_path)
         self.version=b['version']
@@ -218,7 +218,7 @@ class AMPV10:
 
         seg_digit=lls.argmax(1)
 
-        # Especialista V10 {5,6,8,9}.
+        # Especialista heredado de V10 {5,6,8,9}.
         sp0=self.specialist.predict_proba(H)
         sclasses=self.specialist.classes_.astype(int)
         order=np.argsort(sp0,axis=1)[:,::-1]
@@ -288,12 +288,31 @@ class AMPV10:
                 value_v10=(float(raw_v10[:decimal_pos]+'.'+raw_v10[decimal_pos:])
                            if decimal_pos<4 else float(raw_v10))
 
+            # V11: restricción física de posición decimal aportada por Latitud/Nexlab.
+            # - Si el primer dígito NO es 1, el único formato válido es XX.XX.
+            # - Si el primer dígito es 1, el detector visual decide solamente
+            #   entre XX.XX (posición 2) y XXX.X (posición 3).
+            decimal_pos_visual=decimal_pos
+            decimal_pos_v11=decimal_pos
+            value_v11=value_v10
+            decimal_rule_applied=False
+            if raw_v10 is not None:
+                if raw_v10[0] != '1':
+                    decimal_pos_v11=2
+                    decimal_rule_applied=(decimal_pos_v11 != decimal_pos_visual)
+                else:
+                    decimal_pos_v11=2 if ds[1] >= ds[2] else 3
+                    decimal_rule_applied=(decimal_pos_v11 != decimal_pos_visual)
+                value_v11=float(raw_v10[:decimal_pos_v11]+'.'+raw_v10[decimal_pos_v11:])
+
             results.append({
                 'phase':f'F{fi+1}',
-                'value':value_v10,
+                'value':value_v11,
                 'status':status,
                 'raw_digits':raw_v10,
-                'decimal_pos':decimal_pos,
+                'decimal_pos':decimal_pos_v11,
+                'decimal_pos_visual':decimal_pos_visual,
+                'decimal_rule_applied':decimal_rule_applied,
                 'rule':rule,
                 'n_digit_overrides_v10':overrides,
                 'decimal_scores':ds,
