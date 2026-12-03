@@ -1,8 +1,11 @@
 variable,nombre,unidad,fuente,version
 top.apertura,Apertura válvula,0-10,top,top-v3.1
-left.distancia_a,Distancia pesa A,mm,left,left-v3
-left.distancia_b,Distancia pesa B,mm,left,left-v3
-left.angulo,Ángulo palanca,°,left,left-v3
+left.momento,Peso × distancia total (A + B),kg·cm,left,left-v4
+left.momento_a,Peso × distancia A,kg·cm,left,left-v4
+left.momento_b,Peso × distancia B,kg·cm,left,left-v4
+left.distancia_a,Distancia pesa A,mm,left,left-v4
+left.distancia_b,Distancia pesa B,mm,left,left-v4
+left.angulo,Ángulo palanca,°,left,left-v4
 amp.f1,Amperaje F1,A,amp,amp-v11
 amp.f2,Amperaje F2,A,amp,amp-v11
 amp.f3,Amperaje F3,A,amp,amp-v11
