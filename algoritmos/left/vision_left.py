@@ -1210,6 +1210,10 @@ def piezas_de_pesa(wb, mask, eje, t_a, t_b, medio_ancho=20):
             por_clase.setdefault(_clase_de_tono(float(np.median(hsv[y[sel], x[sel], 0])) * 2), []).append(t)
     largo = max(t_b - t_a, 1.0)
     piezas = [(c, float(np.median(ts))) for c, ts in por_clase.items() if len(ts) >= PIEZA_MIN_PARTE * largo]
+    # Un tramo de tono "otro" junto a una pesa reconocida es el borde del bloque sobre el soporte de la máquina
+    # (reflejos rosados o anaranjados; visto en oct-nov en la varilla A pegada a la máquina), no otra pesa.
+    if any(c != "otro" for c, _ in piezas):
+        piezas = [p for p in piezas if p[0] != "otro"]
     return sorted(piezas, key=lambda x: x[1])
 
 

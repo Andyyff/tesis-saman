@@ -867,7 +867,7 @@ t,archivo,variable,valor,estado,detalle,version,nexlab
 2026-10-31T17:00:42-03:00,RIC-0001-LEFT_2026-10-31_17-00-42.jpg,distancia_a,135.3,medida,,left-v4,
 2026-10-31T17:00:42-03:00,RIC-0001-LEFT_2026-10-31_17-00-42.jpg,distancia_b,147.1,medida,"descartado un objeto a t=381: tapa solo el 37 % de la barra, esta detras o al costado, no ensartado en ella",left-v4,
 2026-10-31T17:00:42-03:00,RIC-0001-LEFT_2026-10-31_17-00-42.jpg,momento,,peso_desconocido,falta el peso × distancia de una varilla,left-v4,
-2026-10-31T17:00:42-03:00,RIC-0001-LEFT_2026-10-31_17-00-42.jpg,momento_a,,peso_desconocido,"no se reconoce el color de la pesa (otro, azul)",left-v4,
+2026-10-31T17:00:42-03:00,RIC-0001-LEFT_2026-10-31_17-00-42.jpg,momento_a,9.55,medida,azul 0.706 kg × 13.5 cm,left-v4,
 2026-10-31T17:00:42-03:00,RIC-0001-LEFT_2026-10-31_17-00-42.jpg,momento_b,,peso_desconocido,no se reconoce el color de la pesa (otro),left-v4,
 2026-10-31T17:07:23-03:00,RIC-0001-LEFT_2026-10-31_17-07-23.jpg,angulo,71.43,medida,,left-v4,
 2026-10-31T17:07:23-03:00,RIC-0001-LEFT_2026-10-31_17-07-23.jpg,distancia_a,143.9,medida,,left-v4,
