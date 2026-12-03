@@ -6,6 +6,7 @@ on:
     inputs:
       desde: { description: "Primer día (AAAA-MM-DD)", required: true, default: "2026-10-01" }
       hasta: { description: "Último día (AAAA-MM-DD)", required: true, default: "2026-10-23" }
+      rehacer: { description: "Cámara a volver a procesar desde cero (top, left o amp); vacío = solo fotos faltantes", required: false, default: "" }
 permissions:
   contents: write
 jobs:
@@ -35,6 +36,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
+      - if: inputs.rehacer != ''
+        run: rm -f "datos/lecturas/${{ inputs.rehacer }}/${{ matrix.fecha }}.csv"
       - run: python flujo.py ${{ matrix.fecha }}
       - uses: actions/upload-artifact@v4
         with:

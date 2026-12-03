@@ -1174,6 +1174,45 @@ def mascaras_color(wb, fondo_fijo=None):
     return mv, mp
 
 
+# v4: peso de cada pesa según su color (pesadas en balanza por Latitud, nov 2026). Con el tono:
+# azul/celeste 170-230°, amarilla 40-75°, roja/rosa >= 320° o < 20°. Otro tono (ej. foto con tinte violeta) no
+# se adivina: esa pesa queda sin peso y no hay peso × distancia.
+PESO_PESA_G = {"azul": 705.65, "amarilla": 994.63, "roja": 1838.78}
+PIEZA_MIN_PARTE = 0.30   # parte del bloque que tiene que ocupar un color para contar como una pesa
+
+
+def _clase_de_tono(h):
+    if 170 <= h < 230:
+        return "azul"
+    if 40 <= h < 75:
+        return "amarilla"
+    if h >= 320 or h < 20:
+        return "roja"
+    return "otro"
+
+
+def piezas_de_pesa(wb, mask, eje, t_a, t_b, medio_ancho=20):
+    """[(color, t_centro)] de las pesas que forman el bloque detectado entre t_a y t_b. Se mira el color a lo largo
+    de la barra; un color cuenta como pesa si ocupa al menos PIEZA_MIN_PARTE del bloque (los bordes tienen sombras
+    y reflejos de otros tonos). Dos pesas pegadas de distinto color (amarilla + azul) dan dos piezas; dos pegadas
+    del mismo color no se pueden separar por color y cuentan como una."""
+    u = eje["u"]; nrm = np.array([-u[1], u[0]])
+    hsv = cv2.cvtColor(wb, cv2.COLOR_BGR2HSV)
+    H, W = mask.shape
+    por_clase = {}
+    for t in np.arange(t_a, t_b, 1.0):
+        q = eje["p0"][None, :] + t * u[None, :] + nrm[None, :] * np.arange(-medio_ancho, medio_ancho + 1)[:, None]
+        x = np.round(q[:, 0]).astype(int); y = np.round(q[:, 1]).astype(int)
+        ok = (x >= 0) & (x < W) & (y >= 0) & (y < H)
+        x, y = x[ok], y[ok]
+        sel = mask[y, x] > 0
+        if sel.sum() >= 5:
+            por_clase.setdefault(_clase_de_tono(float(np.median(hsv[y[sel], x[sel], 0])) * 2), []).append(t)
+    largo = max(t_b - t_a, 1.0)
+    piezas = [(c, float(np.median(ts))) for c, ts in por_clase.items() if len(ts) >= PIEZA_MIN_PARTE * largo]
+    return sorted(piezas, key=lambda x: x[1])
+
+
 def tono_en_tramo(wb, mask, eje, t_a, t_b, medio_ancho=20):
     """Tono medio de los pixeles encendidos dentro de un tramo del corredor."""
     u = eje["u"]; nrm = np.array([-u[1], u[0]])
@@ -1654,6 +1693,13 @@ def medir_varilla(gris, wb, mv, mp, eje, nombre, color_usable=True, rel=None):
     r["paso_medido_px"] = round(float(eje["periodo"]), 2) if eje.get("periodo") else None
     r["distancia_pasos"] = round(dist / paso, 2)
     r["distancia_mm"] = round(dist / paso * PASO_MM, 1)
+    if r["metodo_pesa"] == "color" and color_usable:
+        # v4: cada pesa de la barra con su color y su distancia (puede haber dos juntas, ej. amarilla + azul)
+        piezas = piezas_de_pesa(wb, mp, eje, pesa[0], pesa[1])
+        if len(piezas) == 1:          # una sola pesa: su distancia es la del modelo (validada)
+            piezas = [(piezas[0][0], t_pesa)]
+        r["pesas"] = [dict(color=c, peso_g=PESO_PESA_G.get(c), distancia_mm=round(float(tc - t_origen) / paso * PASO_MM, 1))
+                      for c, tc in piezas]
     if uso_medido:
         r["notas"].append(f"el paso de rosca de esta foto ({paso:.1f} px) se aparta del modelo: "
                           f"la geometria del eje esta corrida, se usa el medido")

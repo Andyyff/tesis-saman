@@ -54,7 +54,7 @@ Responder en castellano rioplatense, simple. Modo de trabajo preferido: cambios 
 - **Alertas** (`chequeos.py`): por volumen o patrón sostenido 30 min, nunca por una foto. Tipos equipo (pocas fotos, sensores sin datos, flujo) / datos (> 30 % de fotos sin leer con la máquina encendida, fase de amperaje separada > 15 A, dif. de temperatura fuera de 2-9 °C) / info.
 - Panel sin Nexlab, sin KPIs grandes ni sección de alertas; rango de fechas, vista por mes (de `historial.json`), esquema de bloques. Monitoreo: fotos de amp derechas, zoom, filtro por motivo, "máquina apagada".
 - **Avisos por mail**: `avisar.py` (en flujo.yml, después de flujo.py) abre un aviso de GitHub por día con etiqueta `alerta` y comenta las alertas nuevas; GitHub manda mail a quienes siguen el repo (Watch). Cada alerta se avisa una vez (clave estable; `datos/panel/avisadas.json`).
-- Pendiente: torque (distancia × masa; pesa azul 705,65 g, amarilla 994,63 g, roja 1838,78 g; falta confirmar brazo y ángulo).
+- **Peso × distancia (left v4, 02/12/2026)**: `left.momento` (total), `momento_a`, `momento_b` en kg·cm = Σ peso de cada pesa (por color: azul 705,65 g, amarilla 994,63 g, roja 1838,78 g) × distancia al tapón. Las pesas pegadas de distinto color se separan por color (`piezas_de_pesa`, un color cuenta si ocupa ≥ 30 % del bloque); color no reconocido → sin valor (`peso_desconocido`). Es el gráfico principal del panel. Histórico rehecho con `historia.yml` (input `rehacer: left`).
 
 ## Pendientes
 

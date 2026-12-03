@@ -162,11 +162,11 @@ const MODELOS = {
     "Detecta el punto decimal mirando la foto (no lo adivina por el tamaño del número).",
     "Si no está seguro, prueba lectores de rescate más conservadores; si igual no hay certeza, devuelve NO_VALIDO en vez de un número."] },
 };
-const NOMBRES = { "top.apertura": "Apertura válvula", "left.distancia_a": "Distancia pesa A", "left.distancia_b": "Distancia pesa B",
+const NOMBRES = { "left.momento": "Peso × distancia total", "left.momento_a": "Peso × distancia A", "left.momento_b": "Peso × distancia B", "top.apertura": "Apertura válvula", "left.distancia_a": "Distancia pesa A", "left.distancia_b": "Distancia pesa B",
   "left.angulo": "Ángulo palanca", "amp.f1": "Amperaje F1", "amp.f2": "Amperaje F2", "amp.f3": "Amperaje F3" };
 const MOTIVOS = { sin_pesa: "la varilla no tiene pesa", no_valido_alineacion: "no se pudo alinear la foto (¿poca luz?)",
   color_inutilizable: "el color de la foto no sirve", mango_no_visible: "el mango no se ve", mango_no_encontrado: "no encontró el mango",
-  pesa_no_encontrada: "no encontró la pesa", distinta_a_vecinas: "muy distinto a las fotos vecinas (se descarta)", alineacion_fallida: "falló la alineación", fuera_de_rango: "dio un valor fuera de rango (se descarta)",
+  pesa_no_encontrada: "no encontró la pesa", peso_desconocido: "no se reconoce el color de la pesa", distinta_a_vecinas: "muy distinto a las fotos vecinas (se descarta)", alineacion_fallida: "falló la alineación", fuera_de_rango: "dio un valor fuera de rango (se descarta)",
   angulo_no_medido: "no pudo medir el ángulo", imagen_ilegible: "la imagen no se pudo leer" };
 const motivo = m => MOTIVOS[m] || m.replaceAll("_", " ");
 const pct = x => x == null ? "—" : Math.round(x * 100) + "%";
@@ -305,6 +305,7 @@ const TECNICO = {
     ["Encontrar la varilla", "La rosca tiene una hendidura cada 10 mm: es un patrón que se repite. Se busca la recta donde la imagen tiene esa repetición (transformada de Fourier del perfil de brillo). El período medido en píxeles es la regla: 1 período = 10 mm."],
     ["Distancia", "Se ubica el tapón verde (por color) y la pesa (celeste, por color y porque tapa la barra). distancia (mm) = píxeles entre tapón y pesa ÷ píxeles por hendidura × 10. Como la regla es la propia rosca, no depende de a qué distancia esté la cámara. Si da fuera del largo físico de la barra (230 mm), se descarta."],
     ["Ángulo", "Ángulo en la perilla roja entre la recta que va al tapón verde y la ficha magenta fija de la máquina."],
+    ["Peso × distancia (v4)", "Se recorre la pesa a lo largo de la barra mirando su color: azul/celeste (0,706 kg), amarilla (0,995 kg) o roja (1,839 kg), pesadas en balanza. Un color cuenta como pesa si ocupa al menos el 30 % del bloque, así dos pesas pegadas de distinto color se separan. Por varilla: suma de peso (kg) × distancia al tapón (cm); el total suma A y B. Una varilla sin pesa aporta 0. Si el color no se reconoce (ej. foto con tinte violeta) no se adivina: queda sin valor. Límite: dos pesas pegadas del mismo color cuentan como una."],
     ["Control de errores sueltos", "Si una distancia se aleja más de 30 mm de las fotos de antes y de después, y esas coinciden entre sí, se descarta (ej.: un operario delante de la varilla). No se reemplaza por otro valor."],
   ],
   amp: [

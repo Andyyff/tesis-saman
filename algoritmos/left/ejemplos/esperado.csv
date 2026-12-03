@@ -1,6 +1,7 @@
-archivo,distancia_a,estado_distancia_a,distancia_b,estado_distancia_b,angulo,estado_angulo
-RIC-0001-LEFT_2026-07-01_00-58-36.jpg,,sin_pesa,,sin_pesa,71.33,medida
-RIC-0001-LEFT_2026-07-04_00-27-17.jpg,168.4,medida,133.2,medida,68.7,medida
-RIC-0001-LEFT_2026-07-04_02-19-04.jpg,,color_inutilizable,,color_inutilizable,66.91,medida
-RIC-0001-LEFT_2026-07-14_20-27-27.jpg,,pesa_no_encontrada,120.2,medida,69.01,medida
-RIC-0001-LEFT_2026-07-17_06-34-57.jpg,144.3,medida,,sin_pesa,69.48,medida
+archivo,momento,estado_momento,momento_a,estado_momento_a,momento_b,estado_momento_b,distancia_a,estado_distancia_a,distancia_b,estado_distancia_b,angulo,estado_angulo
+RIC-0001-LEFT_2026-07-01_00-58-36.jpg,0.0,medida,0.0,medida,0.0,medida,,sin_pesa,,sin_pesa,71.33,medida
+RIC-0001-LEFT_2026-07-04_00-27-17.jpg,21.28,medida,11.88,medida,9.4,medida,168.4,medida,133.2,medida,68.7,medida
+RIC-0001-LEFT_2026-07-04_02-19-04.jpg,,color_inutilizable,,color_inutilizable,,color_inutilizable,,color_inutilizable,,color_inutilizable,66.91,medida
+RIC-0001-LEFT_2026-07-14_20-27-27.jpg,,pesa_no_encontrada,,pesa_no_encontrada,8.48,medida,,pesa_no_encontrada,120.2,medida,69.01,medida
+RIC-0001-LEFT_2026-07-17_06-34-57.jpg,10.18,medida,10.18,medida,0.0,medida,144.3,medida,,sin_pesa,69.48,medida
+RIC-0001-LEFT_2026-10-02_01-40-38.jpg,30.53,medida,9.07,medida,21.46,medida,128.5,medida,125.4,medida,68.89,medida

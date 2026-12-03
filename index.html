@@ -99,6 +99,9 @@ const BASE = "datos/panel/";
 const COLORES = ["#4C72B0", "#DD8452", "#55A868", "#C44E52", "#8172B3"];
 // Qué se grafica junto, en este orden. "maquina": solo con la máquina encendida.
 const GRAFICOS = [
+  { seccion: "Presión de las pesas sobre el arroz" },
+  { titulo: "Peso × distancia de las pesas (kg·cm)", vars: ["left.momento", "left.momento_a", "left.momento_b"], maquina: true, ancho: true,
+    nota: "Peso de cada pesa según su color (azul 0,706 kg, amarilla 0,995 kg, roja 1,839 kg) por su distancia al tapón, sumado en cada varilla. Define cuánto arroz entra en la máquina." },
   { seccion: "Operación de la máquina" },
   { titulo: "Apertura de válvula (0-10)", vars: ["top.apertura"], maquina: true },
   { titulo: "Amperaje por fase (A)", vars: ["amp.f1", "amp.f2", "amp.f3"], maquina: true },
@@ -113,11 +116,12 @@ const GRAFICOS = [
 ];
 const MENSUAL = [
   { titulo: "Horas de máquina encendida", tipo: "horas" },
+  { titulo: "Peso × distancia de las pesas promedio (kg·cm)", vars: ["left.momento", "left.momento_a", "left.momento_b"] },
   { titulo: "Apertura de válvula promedio (0-10)", vars: ["top.apertura"] },
   { titulo: "Amperaje promedio por fase (A)", vars: ["amp.f1", "amp.f2", "amp.f3"] },
   { titulo: "Diferencia de temperatura del arroz promedio (°C)", vars: ["clima.dif_temp"] },
 ];
-const NOMBRES = { "top.apertura": "Apertura", "amp.f1": "F1", "amp.f2": "F2", "amp.f3": "F3", "clima.dif_temp": "Salida − entrada",
+const NOMBRES = { "left.momento": "Total (A + B)", "left.momento_a": "Varilla A", "left.momento_b": "Varilla B", "top.apertura": "Apertura", "amp.f1": "F1", "amp.f2": "F2", "amp.f3": "F3", "clima.dif_temp": "Salida − entrada",
                   "clima.temp_entrada": "Entrada", "clima.temp_salida": "Salida", "left.distancia_a": "Pesa A", "left.distancia_b": "Pesa B" };
 let graficos = [], vista = "detalle", indice = null;
 
@@ -207,6 +211,7 @@ function pintarAhora(dias, filas) {
   document.getElementById("ahora").innerHTML = [
     `Máquina: <b>${ultimoEstado ? ultimoEstado.m : "sin dato"}</b>`,
     `Encendida en el período: <b>${(encendidos * 10 / 60).toFixed(1)} h</b> de ${(filas.length * 10 / 60).toFixed(0)} h`,
+    `Último peso × distancia: <b>${fmt(ult("left.momento"))} kg·cm</b>`,
     `Última apertura: <b>${fmt(ult("top.apertura"))}</b>`,
     `Último amperaje: <b>${amp.map(fmt).join(" / ")} A</b>`,
     `Última diferencia de temperatura del arroz: <b>${fmt(ult("clima.dif_temp"))} °C</b>`,
@@ -217,6 +222,7 @@ function grafico(cont, titulo, nota, config) {
   const div = document.createElement("div");
   div.className = "tarjeta";
   div.innerHTML = `<h3>${titulo}</h3>${nota ? `<div class="nota">${nota}</div>` : ""}<div class="lienzo"><canvas></canvas></div>`;
+  if (config.ancho) { div.style.gridColumn = "1 / -1"; div.querySelector(".lienzo").style.height = "320px"; }
   cont.appendChild(div);
   graficos.push(new Chart(div.querySelector("canvas"), config));
 }
@@ -244,7 +250,7 @@ function pintarDetalle(filas, variables, paso) {
       label: NOMBRES[vid] || variables[vid].nombre, borderColor: COLORES[i], backgroundColor: COLORES[i],
       data: filas.map(f => paso === "10 min" && def.maquina && f.m !== "encendida" ? null : (f.v[vid] ?? null)),
       borderWidth: 2, pointRadius: 0, pointHoverRadius: 4, tension: 0.2, spanGaps: false, yAxisID: def.dosEjes && i === 1 ? "y2" : "y" }));
-    grafico(cont, def.titulo, def.nota, { type: "line", data: { labels: etiquetas, datasets },
+    grafico(cont, def.titulo, def.nota, { type: "line", ancho: def.ancho, data: { labels: etiquetas, datasets },
       options: opciones(def.dosEjes ? { y2: { position: "right", grid: { display: false } } } : {}) });
   }
 }
@@ -272,8 +278,8 @@ function pintarMensual(hist) {
     grafico(cont, def.titulo, null, { type: "bar", data: { labels: claves.map(nombreMes), datasets },
       options: opciones({ y: { beginAtZero: true } }) });
   }
-  const vids = ["top.apertura", "amp.f1", "amp.f2", "amp.f3", "clima.dif_temp", "clima.temperatura"];
-  const nom = { "clima.temperatura": "Temp. ambiente", "clima.dif_temp": "Dif. temp. arroz" };
+  const vids = ["left.momento", "top.apertura", "amp.f1", "amp.f2", "amp.f3", "clima.dif_temp", "clima.temperatura"];
+  const nom = { "left.momento": "Peso × distancia", "clima.temperatura": "Temp. ambiente", "clima.dif_temp": "Dif. temp. arroz" };
   document.getElementById("tabla-mes").innerHTML =
     `<thead><tr><th>Mes</th><th>Días</th><th>Horas encendida</th>${vids.map(v => `<th>${nom[v] || NOMBRES[v]} (prom · mín-máx)</th>`).join("")}<th>Alertas equipo / datos</th></tr></thead><tbody>` +
     claves.map(k => `<tr><td>${nombreMes(k)}</td><td>${meses[k].dias}</td><td>${Math.round(meses[k].horas)}</td>` +
