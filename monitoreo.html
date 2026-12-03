@@ -456,6 +456,7 @@ document.addEventListener("keydown", e => {
 
 (async () => {
   cargarOperacion();
+  if (location.hash === "#fotos") document.querySelector('[data-pestana="fotos"]').click();   // link directo a la pestaña de fotos
   try {
     const ind = await traer("datos/panel/indice.json", true);
     document.getElementById("dia").innerHTML = ind.dias.slice().reverse().map(d => `<option>${d}</option>`).join("");
