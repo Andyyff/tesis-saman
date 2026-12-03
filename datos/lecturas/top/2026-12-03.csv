@@ -1,0 +1,73 @@
+t,archivo,variable,valor,estado,detalle,version,nexlab
+2026-12-03T00:03:47-03:00,RIC-0001-TOP_2026-12-03_00-03-47.jpg,apertura,7.613,medida,,top-v3.1,8.1
+2026-12-03T00:10:26-03:00,RIC-0001-TOP_2026-12-03_00-10-26.jpg,apertura,7.647,medida,,top-v3.1,8.3
+2026-12-03T00:17:12-03:00,RIC-0001-TOP_2026-12-03_00-17-12.jpg,apertura,7.646,medida,,top-v3.1,8.1
+2026-12-03T00:23:54-03:00,RIC-0001-TOP_2026-12-03_00-23-54.jpg,apertura,7.708,medida,,top-v3.1,8.5
+2026-12-03T00:30:28-03:00,RIC-0001-TOP_2026-12-03_00-30-28.jpg,apertura,7.641,medida,el mango quedo 7.4px fuera de su recorrido,top-v3.1,8.6
+2026-12-03T00:37:11-03:00,RIC-0001-TOP_2026-12-03_00-37-11.jpg,apertura,7.594,medida,,top-v3.1,8.1
+2026-12-03T00:43:48-03:00,RIC-0001-TOP_2026-12-03_00-43-48.jpg,apertura,7.721,medida,,top-v3.1,8.4
+2026-12-03T00:50:28-03:00,RIC-0001-TOP_2026-12-03_00-50-28.jpg,apertura,7.641,medida,,top-v3.1,8.2
+2026-12-03T00:57:11-03:00,RIC-0001-TOP_2026-12-03_00-57-11.jpg,apertura,7.712,medida,,top-v3.1,8.3
+2026-12-03T01:03:50-03:00,RIC-0001-TOP_2026-12-03_01-03-50.jpg,apertura,7.693,medida,,top-v3.1,8.3
+2026-12-03T01:10:46-03:00,RIC-0001-TOP_2026-12-03_01-10-46.jpg,apertura,7.69,medida,,top-v3.1,8.2
+2026-12-03T01:17:08-03:00,RIC-0001-TOP_2026-12-03_01-17-08.jpg,apertura,7.623,medida,,top-v3.1,8.4
+2026-12-03T01:23:48-03:00,RIC-0001-TOP_2026-12-03_01-23-48.jpg,apertura,7.675,medida,el mango quedo 4.5px fuera de su recorrido,top-v3.1,8.5
+2026-12-03T01:30:41-03:00,RIC-0001-TOP_2026-12-03_01-30-41.jpg,apertura,7.615,medida,,top-v3.1,8.2
+2026-12-03T01:37:23-03:00,RIC-0001-TOP_2026-12-03_01-37-23.jpg,apertura,7.706,medida,el mango quedo 4.7px fuera de su recorrido,top-v3.1,8.4
+2026-12-03T01:43:59-03:00,RIC-0001-TOP_2026-12-03_01-43-59.jpg,apertura,7.637,medida,,top-v3.1,8.1
+2026-12-03T01:50:29-03:00,RIC-0001-TOP_2026-12-03_01-50-29.jpg,apertura,7.623,medida,,top-v3.1,8.2
+2026-12-03T01:57:09-03:00,RIC-0001-TOP_2026-12-03_01-57-09.jpg,apertura,7.727,medida,,top-v3.1,8.2
+2026-12-03T02:03:54-03:00,RIC-0001-TOP_2026-12-03_02-03-54.jpg,apertura,7.296,medida,,top-v3.1,7.9
+2026-12-03T02:10:29-03:00,RIC-0001-TOP_2026-12-03_02-10-29.jpg,apertura,7.371,medida,,top-v3.1,7.7
+2026-12-03T02:17:10-03:00,RIC-0001-TOP_2026-12-03_02-17-10.jpg,apertura,7.357,medida,,top-v3.1,7.9
+2026-12-03T02:23:52-03:00,RIC-0001-TOP_2026-12-03_02-23-52.jpg,apertura,7.324,medida,,top-v3.1,7.9
+2026-12-03T02:30:30-03:00,RIC-0001-TOP_2026-12-03_02-30-30.jpg,apertura,7.299,medida,,top-v3.1,7.7
+2026-12-03T02:37:26-03:00,RIC-0001-TOP_2026-12-03_02-37-26.jpg,apertura,7.374,medida,,top-v3.1,7.9
+2026-12-03T02:43:54-03:00,RIC-0001-TOP_2026-12-03_02-43-54.jpg,apertura,7.286,medida,el mango quedo 6.5px fuera de su recorrido,top-v3.1,8.2
+2026-12-03T02:50:46-03:00,RIC-0001-TOP_2026-12-03_02-50-46.jpg,apertura,7.28,medida,,top-v3.1,7.5
+2026-12-03T02:57:29-03:00,RIC-0001-TOP_2026-12-03_02-57-29.jpg,apertura,7.307,medida,el mango quedo 5.5px fuera de su recorrido,top-v3.1,8.1
+2026-12-03T03:03:51-03:00,RIC-0001-TOP_2026-12-03_03-03-51.jpg,apertura,7.286,medida,,top-v3.1,7.8
+2026-12-03T03:10:36-03:00,RIC-0001-TOP_2026-12-03_03-10-36.jpg,apertura,7.349,medida,,top-v3.1,7.9
+2026-12-03T03:17:16-03:00,RIC-0001-TOP_2026-12-03_03-17-16.jpg,apertura,7.458,medida,,top-v3.1,7.6
+2026-12-03T03:23:58-03:00,RIC-0001-TOP_2026-12-03_03-23-58.jpg,apertura,7.472,medida,,top-v3.1,8.1
+2026-12-03T03:51:54-03:00,RIC-0001-TOP_2026-12-03_03-51-54.jpg,apertura,7.545,medida,,top-v3.1,8.1
+2026-12-03T03:58:24-03:00,RIC-0001-TOP_2026-12-03_03-58-24.jpg,apertura,7.488,medida,,top-v3.1,8.1
+2026-12-03T04:04:25-03:00,RIC-0001-TOP_2026-12-03_04-04-25.jpg,apertura,7.461,medida,,top-v3.1,8.0
+2026-12-03T04:17:17-03:00,RIC-0001-TOP_2026-12-03_04-17-17.jpg,apertura,7.536,medida,,top-v3.1,8.2
+2026-12-03T04:23:54-03:00,RIC-0001-TOP_2026-12-03_04-23-54.jpg,apertura,7.479,medida,,top-v3.1,8.0
+2026-12-03T04:30:35-03:00,RIC-0001-TOP_2026-12-03_04-30-35.jpg,apertura,7.41,medida,,top-v3.1,7.6
+2026-12-03T04:37:30-03:00,RIC-0001-TOP_2026-12-03_04-37-30.jpg,apertura,7.492,medida,,top-v3.1,8.0
+2026-12-03T04:43:56-03:00,RIC-0001-TOP_2026-12-03_04-43-56.jpg,apertura,7.416,medida,,top-v3.1,8.0
+2026-12-03T04:50:42-03:00,RIC-0001-TOP_2026-12-03_04-50-42.jpg,apertura,7.467,medida,el mango quedo 4.3px fuera de su recorrido,top-v3.1,8.2
+2026-12-03T04:57:12-03:00,RIC-0001-TOP_2026-12-03_04-57-12.jpg,apertura,7.432,medida,,top-v3.1,7.6
+2026-12-03T05:03:53-03:00,RIC-0001-TOP_2026-12-03_05-03-53.jpg,apertura,7.476,medida,el mango quedo 5.8px fuera de su recorrido,top-v3.1,8.2
+2026-12-03T05:10:31-03:00,RIC-0001-TOP_2026-12-03_05-10-31.jpg,apertura,7.444,medida,,top-v3.1,8.0
+2026-12-03T05:17:16-03:00,RIC-0001-TOP_2026-12-03_05-17-16.jpg,apertura,7.463,medida,,top-v3.1,7.8
+2026-12-03T05:23:54-03:00,RIC-0001-TOP_2026-12-03_05-23-54.jpg,apertura,7.419,medida,,top-v3.1,7.9
+2026-12-03T05:30:35-03:00,RIC-0001-TOP_2026-12-03_05-30-35.jpg,apertura,7.385,medida,,top-v3.1,7.9
+2026-12-03T05:37:13-03:00,RIC-0001-TOP_2026-12-03_05-37-13.jpg,apertura,7.863,medida,,top-v3.1,8.1
+2026-12-03T05:43:54-03:00,RIC-0001-TOP_2026-12-03_05-43-54.jpg,apertura,7.91,medida,,top-v3.1,8.4
+2026-12-03T05:50:38-03:00,RIC-0001-TOP_2026-12-03_05-50-38.jpg,apertura,7.973,medida,,top-v3.1,8.4
+2026-12-03T05:57:15-03:00,RIC-0001-TOP_2026-12-03_05-57-15.jpg,apertura,7.918,medida,,top-v3.1,8.6
+2026-12-03T06:03:56-03:00,RIC-0001-TOP_2026-12-03_06-03-56.jpg,apertura,7.838,medida,,top-v3.1,8.4
+2026-12-03T06:10:46-03:00,RIC-0001-TOP_2026-12-03_06-10-46.jpg,apertura,7.927,medida,,top-v3.1,8.4
+2026-12-03T06:17:15-03:00,RIC-0001-TOP_2026-12-03_06-17-15.jpg,apertura,7.94,medida,,top-v3.1,8.7
+2026-12-03T06:24:10-03:00,RIC-0001-TOP_2026-12-03_06-24-10.jpg,apertura,7.968,medida,,top-v3.1,8.6
+2026-12-03T06:30:59-03:00,RIC-0001-TOP_2026-12-03_06-30-59.jpg,apertura,7.971,medida,,top-v3.1,8.6
+2026-12-03T06:37:17-03:00,RIC-0001-TOP_2026-12-03_06-37-17.jpg,apertura,7.927,medida,,top-v3.1,8.6
+2026-12-03T06:44:12-03:00,RIC-0001-TOP_2026-12-03_06-44-12.jpg,apertura,0.0,medida,el mango quedo 6.8px fuera de su recorrido | en el tope de cerrada (la recta da -0.294): se informa 0,top-v3.1,0.0
+2026-12-03T06:50:39-03:00,RIC-0001-TOP_2026-12-03_06-50-39.jpg,apertura,0.0,medida,el mango quedo 5.8px fuera de su recorrido | en el tope de cerrada (la recta da -0.31): se informa 0,top-v3.1,0.0
+2026-12-03T06:57:19-03:00,RIC-0001-TOP_2026-12-03_06-57-19.jpg,apertura,8.886,medida,,top-v3.1,9.5
+2026-12-03T07:03:58-03:00,RIC-0001-TOP_2026-12-03_07-03-58.jpg,apertura,8.892,medida,,top-v3.1,9.5
+2026-12-03T07:10:38-03:00,RIC-0001-TOP_2026-12-03_07-10-38.jpg,apertura,8.491,medida,,top-v3.1,8.8
+2026-12-03T07:17:21-03:00,RIC-0001-TOP_2026-12-03_07-17-21.jpg,apertura,8.552,medida,el mango quedo 4.3px fuera de su recorrido,top-v3.1,9.3
+2026-12-03T07:24:13-03:00,RIC-0001-TOP_2026-12-03_07-24-13.jpg,apertura,7.553,medida,,top-v3.1,8.3
+2026-12-03T07:30:45-03:00,RIC-0001-TOP_2026-12-03_07-30-45.jpg,apertura,0.0,medida,el mango quedo 7.7px fuera de su recorrido | en el tope de cerrada (la recta da -0.297): se informa 0,top-v3.1,0.0
+2026-12-03T07:37:20-03:00,RIC-0001-TOP_2026-12-03_07-37-20.jpg,apertura,7.669,medida,,top-v3.1,8.3
+2026-12-03T07:44:06-03:00,RIC-0001-TOP_2026-12-03_07-44-06.jpg,apertura,7.776,medida,,top-v3.1,8.4
+2026-12-03T07:50:41-03:00,RIC-0001-TOP_2026-12-03_07-50-41.jpg,apertura,7.542,medida,,top-v3.1,8.2
+2026-12-03T07:57:19-03:00,RIC-0001-TOP_2026-12-03_07-57-19.jpg,apertura,7.578,medida,,top-v3.1,8.3
+2026-12-03T08:04:05-03:00,RIC-0001-TOP_2026-12-03_08-04-05.jpg,apertura,7.544,medida,el mango quedo 6.1px fuera de su recorrido,top-v3.1,8.5
+2026-12-03T08:10:42-03:00,RIC-0001-TOP_2026-12-03_08-10-42.jpg,apertura,7.545,medida,,top-v3.1,8.4
+2026-12-03T08:17:20-03:00,RIC-0001-TOP_2026-12-03_08-17-20.jpg,apertura,7.532,medida,,top-v3.1,8.5
+2026-12-03T08:24:07-03:00,RIC-0001-TOP_2026-12-03_08-24-07.jpg,apertura,7.56,medida,,top-v3.1,8.4

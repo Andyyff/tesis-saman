@@ -173,3 +173,18 @@ t,archivo,variable,valor,estado,detalle,version,nexlab
 2026-12-02T21:57:08-03:00,RIC-0001-TOP_2026-12-02_21-57-08.jpg,apertura,7.662,medida,el mango quedo 4.7px fuera de su recorrido,top-v3.1,8.4
 2026-12-02T22:04:19-03:00,RIC-0001-TOP_2026-12-02_22-04-19.jpg,apertura,7.379,medida,,top-v3.1,7.9
 2026-12-02T22:17:08-03:00,RIC-0001-TOP_2026-12-02_22-17-08.jpg,apertura,7.452,medida,el mango quedo 5.0px fuera de su recorrido,top-v3.1,8.1
+2026-12-02T22:23:50-03:00,RIC-0001-TOP_2026-12-02_22-23-50.jpg,apertura,7.352,medida,,top-v3.1,7.8
+2026-12-02T22:30:27-03:00,RIC-0001-TOP_2026-12-02_22-30-27.jpg,apertura,7.316,medida,el mango quedo -4.4px fuera de su recorrido,top-v3.1,7.8
+2026-12-02T22:37:08-03:00,RIC-0001-TOP_2026-12-02_22-37-08.jpg,apertura,7.417,medida,,top-v3.1,8.1
+2026-12-02T22:43:58-03:00,RIC-0001-TOP_2026-12-02_22-43-58.jpg,apertura,7.416,medida,el mango quedo 4.7px fuera de su recorrido,top-v3.1,8.3
+2026-12-02T22:50:27-03:00,RIC-0001-TOP_2026-12-02_22-50-27.jpg,apertura,7.482,medida,,top-v3.1,8.0
+2026-12-02T22:57:06-03:00,RIC-0001-TOP_2026-12-02_22-57-06.jpg,apertura,0.0,medida,el mango quedo 5.4px fuera de su recorrido | en el tope de cerrada (la recta da -0.284): se informa 0,top-v3.1,0.0
+2026-12-02T23:03:49-03:00,RIC-0001-TOP_2026-12-02_23-03-49.jpg,apertura,0.0,medida,el mango quedo 7.8px fuera de su recorrido | en el tope de cerrada (la recta da -0.315): se informa 0,top-v3.1,0.0
+2026-12-02T23:10:52-03:00,RIC-0001-TOP_2026-12-02_23-10-52.jpg,apertura,7.225,medida,,top-v3.1,7.9
+2026-12-02T23:17:06-03:00,RIC-0001-TOP_2026-12-02_23-17-06.jpg,apertura,0.0,medida,el mango quedo 6.8px fuera de su recorrido | en el tope de cerrada (la recta da -0.294): se informa 0,top-v3.1,0.0
+2026-12-02T23:23:54-03:00,RIC-0001-TOP_2026-12-02_23-23-54.jpg,apertura,0.0,medida,el mango quedo 5.2px fuera de su recorrido | en el tope de cerrada (la recta da -0.316): se informa 0,top-v3.1,0.0
+2026-12-02T23:30:26-03:00,RIC-0001-TOP_2026-12-02_23-30-26.jpg,apertura,7.141,medida,,top-v3.1,7.8
+2026-12-02T23:37:07-03:00,RIC-0001-TOP_2026-12-02_23-37-07.jpg,apertura,7.685,medida,,top-v3.1,8.3
+2026-12-02T23:43:51-03:00,RIC-0001-TOP_2026-12-02_23-43-51.jpg,apertura,7.622,medida,,top-v3.1,8.2
+2026-12-02T23:50:30-03:00,RIC-0001-TOP_2026-12-02_23-50-30.jpg,apertura,7.638,medida,,top-v3.1,8.3
+2026-12-02T23:57:07-03:00,RIC-0001-TOP_2026-12-02_23-57-07.jpg,apertura,7.619,medida,,top-v3.1,8.1
