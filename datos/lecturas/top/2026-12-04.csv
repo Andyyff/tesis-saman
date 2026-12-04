@@ -1,0 +1,45 @@
+t,archivo,variable,valor,estado,detalle,version,nexlab
+2026-12-04T00:06:52-03:00,RIC-0001-TOP_2026-12-04_00-06-52.jpg,apertura,7.341,medida,,top-v3.1,7.5
+2026-12-04T00:12:51-03:00,RIC-0001-TOP_2026-12-04_00-12-51.jpg,apertura,7.339,medida,,top-v3.1,7.7
+2026-12-04T00:19:33-03:00,RIC-0001-TOP_2026-12-04_00-19-33.jpg,apertura,7.333,medida,,top-v3.1,7.4
+2026-12-04T00:26:12-03:00,RIC-0001-TOP_2026-12-04_00-26-12.jpg,apertura,7.317,medida,,top-v3.1,7.5
+2026-12-04T00:32:51-03:00,RIC-0001-TOP_2026-12-04_00-32-51.jpg,apertura,7.296,medida,,top-v3.1,7.7
+2026-12-04T00:39:54-03:00,RIC-0001-TOP_2026-12-04_00-39-54.jpg,apertura,7.335,medida,el mango quedo 4.3px fuera de su recorrido,top-v3.1,7.7
+2026-12-04T00:46:12-03:00,RIC-0001-TOP_2026-12-04_00-46-12.jpg,apertura,7.333,medida,el mango quedo 4.8px fuera de su recorrido,top-v3.1,7.7
+2026-12-04T00:53:27-03:00,RIC-0001-TOP_2026-12-04_00-53-27.jpg,apertura,7.33,medida,el mango quedo 7.3px fuera de su recorrido,top-v3.1,7.8
+2026-12-04T01:06:12-03:00,RIC-0001-TOP_2026-12-04_01-06-12.jpg,apertura,7.292,medida,,top-v3.1,7.3
+2026-12-04T01:12:56-03:00,RIC-0001-TOP_2026-12-04_01-12-56.jpg,apertura,7.313,medida,,top-v3.1,7.3
+2026-12-04T01:19:33-03:00,RIC-0001-TOP_2026-12-04_01-19-33.jpg,apertura,7.317,medida,,top-v3.1,7.5
+2026-12-04T01:26:13-03:00,RIC-0001-TOP_2026-12-04_01-26-13.jpg,apertura,7.346,medida,el mango quedo 5.9px fuera de su recorrido,top-v3.1,7.8
+2026-12-04T01:32:52-03:00,RIC-0001-TOP_2026-12-04_01-32-52.jpg,apertura,7.323,medida,,top-v3.1,7.5
+2026-12-04T01:39:31-03:00,RIC-0001-TOP_2026-12-04_01-39-31.jpg,apertura,7.291,medida,,top-v3.1,7.4
+2026-12-04T01:46:21-03:00,RIC-0001-TOP_2026-12-04_01-46-21.jpg,apertura,7.327,medida,,top-v3.1,7.4
+2026-12-04T01:52:55-03:00,RIC-0001-TOP_2026-12-04_01-52-55.jpg,apertura,7.311,medida,el mango quedo 4.8px fuera de su recorrido,top-v3.1,7.7
+2026-12-04T01:59:43-03:00,RIC-0001-TOP_2026-12-04_01-59-43.jpg,apertura,7.307,medida,,top-v3.1,7.5
+2026-12-04T02:06:13-03:00,RIC-0001-TOP_2026-12-04_02-06-13.jpg,apertura,7.302,medida,,top-v3.1,7.4
+2026-12-04T02:13:15-03:00,RIC-0001-TOP_2026-12-04_02-13-15.jpg,apertura,7.345,medida,,top-v3.1,7.5
+2026-12-04T02:19:42-03:00,RIC-0001-TOP_2026-12-04_02-19-42.jpg,apertura,7.366,medida,,top-v3.1,7.6
+2026-12-04T02:26:18-03:00,RIC-0001-TOP_2026-12-04_02-26-18.jpg,apertura,7.283,medida,,top-v3.1,7.4
+2026-12-04T02:32:57-03:00,RIC-0001-TOP_2026-12-04_02-32-57.jpg,apertura,7.324,medida,,top-v3.1,7.3
+2026-12-04T02:39:39-03:00,RIC-0001-TOP_2026-12-04_02-39-39.jpg,apertura,7.323,medida,,top-v3.1,7.5
+2026-12-04T02:46:16-03:00,RIC-0001-TOP_2026-12-04_02-46-16.jpg,apertura,7.332,medida,,top-v3.1,7.6
+2026-12-04T02:53:05-03:00,RIC-0001-TOP_2026-12-04_02-53-05.jpg,apertura,7.321,medida,,top-v3.1,7.4
+2026-12-04T02:59:34-03:00,RIC-0001-TOP_2026-12-04_02-59-34.jpg,apertura,7.349,medida,,top-v3.1,7.5
+2026-12-04T03:06:37-03:00,RIC-0001-TOP_2026-12-04_03-06-37.jpg,apertura,7.351,medida,,top-v3.1,7.6
+2026-12-04T03:12:55-03:00,RIC-0001-TOP_2026-12-04_03-12-55.jpg,apertura,7.319,medida,,top-v3.1,7.6
+2026-12-04T03:20:11-03:00,RIC-0001-TOP_2026-12-04_03-20-11.jpg,apertura,7.332,medida,,top-v3.1,7.5
+2026-12-04T03:26:14-03:00,RIC-0001-TOP_2026-12-04_03-26-14.jpg,apertura,7.308,medida,,top-v3.1,7.7
+2026-12-04T03:32:58-03:00,RIC-0001-TOP_2026-12-04_03-32-58.jpg,apertura,7.319,medida,,top-v3.1,7.6
+2026-12-04T03:39:34-03:00,RIC-0001-TOP_2026-12-04_03-39-34.jpg,apertura,7.367,medida,el mango quedo 5.2px fuera de su recorrido,top-v3.1,7.6
+2026-12-04T03:46:17-03:00,RIC-0001-TOP_2026-12-04_03-46-17.jpg,apertura,7.369,medida,el mango quedo 4.3px fuera de su recorrido,top-v3.1,7.6
+2026-12-04T03:53:01-03:00,RIC-0001-TOP_2026-12-04_03-53-01.jpg,apertura,7.324,medida,,top-v3.1,7.4
+2026-12-04T03:56:50-03:00,RIC-0001-TOP_2026-12-04_03-56-50.jpg,apertura,7.36,medida,,top-v3.1,7.5
+2026-12-04T03:57:39-03:00,RIC-0001-TOP_2026-12-04_03-57-39.jpg,apertura,7.399,medida,,top-v3.1,7.6
+2026-12-04T04:04:25-03:00,RIC-0001-TOP_2026-12-04_04-04-25.jpg,apertura,7.346,medida,,top-v3.1,7.5
+2026-12-04T04:10:10-03:00,RIC-0001-TOP_2026-12-04_04-10-10.jpg,apertura,7.36,medida,,top-v3.1,7.6
+2026-12-04T04:16:56-03:00,RIC-0001-TOP_2026-12-04_04-16-56.jpg,apertura,7.329,medida,,top-v3.1,7.5
+2026-12-04T04:23:33-03:00,RIC-0001-TOP_2026-12-04_04-23-33.jpg,apertura,7.346,medida,,top-v3.1,7.4
+2026-12-04T04:30:06-03:00,RIC-0001-TOP_2026-12-04_04-30-06.jpg,apertura,7.361,medida,,top-v3.1,7.5
+2026-12-04T04:36:53-03:00,RIC-0001-TOP_2026-12-04_04-36-53.jpg,apertura,7.316,medida,,top-v3.1,7.4
+2026-12-04T04:43:26-03:00,RIC-0001-TOP_2026-12-04_04-43-26.jpg,apertura,7.333,medida,,top-v3.1,7.5
+2026-12-04T04:50:06-03:00,RIC-0001-TOP_2026-12-04_04-50-06.jpg,apertura,7.358,medida,,top-v3.1,7.6
