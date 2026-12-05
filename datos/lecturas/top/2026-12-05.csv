@@ -40,3 +40,22 @@ t,archivo,variable,valor,estado,detalle,version,nexlab
 2026-12-05T04:23:57-03:00,RIC-0001-TOP_2026-12-05_04-23-57.jpg,apertura,7.385,medida,,top-v3.1,7.5
 2026-12-05T04:30:28-03:00,RIC-0001-TOP_2026-12-05_04-30-28.jpg,apertura,7.371,medida,,top-v3.1,7.6
 2026-12-05T04:37:11-03:00,RIC-0001-TOP_2026-12-05_04-37-11.jpg,apertura,7.364,medida,,top-v3.1,7.7
+2026-12-05T04:43:52-03:00,RIC-0001-TOP_2026-12-05_04-43-52.jpg,apertura,7.338,medida,el mango quedo 5.5px fuera de su recorrido,top-v3.1,7.8
+2026-12-05T04:50:32-03:00,RIC-0001-TOP_2026-12-05_04-50-32.jpg,apertura,7.332,medida,,top-v3.1,7.4
+2026-12-05T04:57:09-03:00,RIC-0001-TOP_2026-12-05_04-57-09.jpg,apertura,7.327,medida,,top-v3.1,7.7
+2026-12-05T05:03:47-03:00,RIC-0001-TOP_2026-12-05_05-03-47.jpg,apertura,7.319,medida,el mango quedo 4.1px fuera de su recorrido,top-v3.1,7.7
+2026-12-05T05:10:30-03:00,RIC-0001-TOP_2026-12-05_05-10-30.jpg,apertura,7.364,medida,,top-v3.1,7.6
+2026-12-05T05:17:09-03:00,RIC-0001-TOP_2026-12-05_05-17-09.jpg,apertura,7.335,medida,el mango quedo 5.7px fuera de su recorrido,top-v3.1,7.9
+2026-12-05T05:23:50-03:00,RIC-0001-TOP_2026-12-05_05-23-50.jpg,apertura,7.354,medida,,top-v3.1,7.4
+2026-12-05T05:30:30-03:00,RIC-0001-TOP_2026-12-05_05-30-30.jpg,apertura,7.295,medida,,top-v3.1,7.4
+2026-12-05T05:37:11-03:00,RIC-0001-TOP_2026-12-05_05-37-11.jpg,apertura,7.41,medida,,top-v3.1,7.5
+2026-12-05T05:43:49-03:00,RIC-0001-TOP_2026-12-05_05-43-49.jpg,apertura,7.401,medida,,top-v3.1,7.4
+2026-12-05T05:50:31-03:00,RIC-0001-TOP_2026-12-05_05-50-31.jpg,apertura,7.402,medida,el mango quedo 4.4px fuera de su recorrido,top-v3.1,7.7
+2026-12-05T05:57:17-03:00,RIC-0001-TOP_2026-12-05_05-57-17.jpg,apertura,7.342,medida,,top-v3.1,7.4
+2026-12-05T06:03:52-03:00,RIC-0001-TOP_2026-12-05_06-03-52.jpg,apertura,7.314,medida,,top-v3.1,7.5
+2026-12-05T06:10:34-03:00,RIC-0001-TOP_2026-12-05_06-10-34.jpg,apertura,0.0,medida,el mango quedo 6.1px fuera de su recorrido | en el tope de cerrada (la recta da -0.292): se informa 0,top-v3.1,0.0
+2026-12-05T06:17:24-03:00,RIC-0001-TOP_2026-12-05_06-17-24.jpg,apertura,0.0,medida,el mango quedo 5.7px fuera de su recorrido | en el tope de cerrada (la recta da -0.286): se informa 0,top-v3.1,
+2026-12-05T06:23:59-03:00,RIC-0001-TOP_2026-12-05_06-23-59.jpg,apertura,0.0,medida,el mango quedo 5.8px fuera de su recorrido | en el tope de cerrada (la recta da -0.282): se informa 0,top-v3.1,0.0
+2026-12-05T06:30:41-03:00,RIC-0001-TOP_2026-12-05_06-30-41.jpg,apertura,0.0,medida,el mango quedo 5.9px fuera de su recorrido | en el tope de cerrada (la recta da -0.291): se informa 0,top-v3.1,0.0
+2026-12-05T06:44:02-03:00,RIC-0001-TOP_2026-12-05_06-44-02.jpg,apertura,0.0,medida,el mango quedo 6.0px fuera de su recorrido | en el tope de cerrada (la recta da -0.287): se informa 0,top-v3.1,
+2026-12-05T06:50:43-03:00,RIC-0001-TOP_2026-12-05_06-50-43.jpg,apertura,0.0,medida,el mango quedo 6.0px fuera de su recorrido | en el tope de cerrada (la recta da -0.286): se informa 0,top-v3.1,0.0
