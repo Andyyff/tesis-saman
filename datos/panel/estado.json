@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-12T04:40:13-03:00",
+ "corrida": "2026-12-12T21:01:59-03:00",
  "fecha": "2026-12-12",
  "camaras": {
   "top": {
@@ -8,15 +8,17 @@
    "procesadas": 0
   },
   "left": {
-   "nexlab": 31,
-   "ultima_foto": "2026-12-12T04:34:04-03:00",
-   "procesadas": 31
+   "nexlab": 176,
+   "ultima_foto": "2026-12-12T21:00:40-03:00",
+   "procesadas": 175
   },
   "amp": {
-   "nexlab": 22,
-   "ultima_foto": "2026-12-12T04:43:15-03:00",
-   "procesadas": 22
+   "nexlab": 61,
+   "ultima_foto": "2026-12-12T20:30:42-03:00",
+   "procesadas": 61
   }
  },
- "avisos": []
+ "avisos": [
+  "left: no se pudo bajar RIC-0001-LEFT_2026-12-12_18-20-38.jpg: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+ ]
 }
