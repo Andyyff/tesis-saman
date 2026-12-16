@@ -23,3 +23,15 @@ t,archivo,variable,valor,estado,detalle,version,nexlab
 2026-12-16T03:31:53-03:00,RIC-0001-AMP_2026-12-16_03-31-53.jpg,f1,72.7,medida,V8_CONSENSO,amp-v11,
 2026-12-16T03:31:53-03:00,RIC-0001-AMP_2026-12-16_03-31-53.jpg,f2,71.58,medida,V5,amp-v11,71.58
 2026-12-16T03:31:53-03:00,RIC-0001-AMP_2026-12-16_03-31-53.jpg,f3,72.9,medida,V9_HOG>=0.70,amp-v11,
+2026-12-16T05:36:47-03:00,RIC-0001-AMP_2026-12-16_05-36-47.jpg,f1,,no_valido_digito,,amp-v11,
+2026-12-16T05:36:47-03:00,RIC-0001-AMP_2026-12-16_05-36-47.jpg,f2,,no_valido_digito,,amp-v11,
+2026-12-16T05:36:47-03:00,RIC-0001-AMP_2026-12-16_05-36-47.jpg,f3,49.41,medida,V5,amp-v11,49.41
+2026-12-16T09:30:07-03:00,RIC-0001-AMP_2026-12-16_09-30-07.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-16T09:30:07-03:00,RIC-0001-AMP_2026-12-16_09-30-07.jpg,f2,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2026-12-16T09:30:07-03:00,RIC-0001-AMP_2026-12-16_09-30-07.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2026-12-16T09:49:11-03:00,RIC-0001-AMP_2026-12-16_09-49-11.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-16T09:49:11-03:00,RIC-0001-AMP_2026-12-16_09-49-11.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-16T09:49:11-03:00,RIC-0001-AMP_2026-12-16_09-49-11.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-16T09:56:16-03:00,RIC-0001-AMP_2026-12-16_09-56-16.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-16T09:56:16-03:00,RIC-0001-AMP_2026-12-16_09-56-16.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-16T09:56:16-03:00,RIC-0001-AMP_2026-12-16_09-56-16.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
