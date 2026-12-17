@@ -35,3 +35,6 @@ t,archivo,variable,valor,estado,detalle,version,nexlab
 2026-12-16T09:56:16-03:00,RIC-0001-AMP_2026-12-16_09-56-16.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
 2026-12-16T09:56:16-03:00,RIC-0001-AMP_2026-12-16_09-56-16.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
 2026-12-16T09:56:16-03:00,RIC-0001-AMP_2026-12-16_09-56-16.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-16T23:37:35-03:00,RIC-0001-AMP_2026-12-16_23-37-35.jpg,f1,94.4,medida,V8_CONSENSO,amp-v11,94.4
+2026-12-16T23:37:35-03:00,RIC-0001-AMP_2026-12-16_23-37-35.jpg,f2,93.97,medida,V5,amp-v11,93.97
+2026-12-16T23:37:35-03:00,RIC-0001-AMP_2026-12-16_23-37-35.jpg,f3,94.04,medida,V8_CONSENSO,amp-v11,94.04
