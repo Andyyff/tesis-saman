@@ -32,3 +32,37 @@ t,archivo,variable,valor,estado,detalle,version,nexlab
 2026-12-17T16:27:10-03:00,RIC-0001-TOP_2026-12-17_16-27-10.jpg,apertura,8.835,medida,,top-v3.1,9.0
 2026-12-17T16:33:47-03:00,RIC-0001-TOP_2026-12-17_16-33-47.jpg,apertura,8.839,medida,,top-v3.1,9.1
 2026-12-17T16:40:24-03:00,RIC-0001-TOP_2026-12-17_16-40-24.jpg,apertura,8.916,medida,,top-v3.1,9.3
+2026-12-17T16:47:03-03:00,RIC-0001-TOP_2026-12-17_16-47-03.jpg,apertura,8.871,medida,,top-v3.1,9.1
+2026-12-17T16:53:50-03:00,RIC-0001-TOP_2026-12-17_16-53-50.jpg,apertura,8.893,medida,,top-v3.1,9.1
+2026-12-17T17:00:33-03:00,RIC-0001-TOP_2026-12-17_17-00-33.jpg,apertura,8.88,medida,,top-v3.1,9.0
+2026-12-17T17:07:05-03:00,RIC-0001-TOP_2026-12-17_17-07-05.jpg,apertura,8.934,medida,,top-v3.1,9.2
+2026-12-17T17:13:44-03:00,RIC-0001-TOP_2026-12-17_17-13-44.jpg,apertura,8.842,medida,,top-v3.1,9.0
+2026-12-17T17:20:30-03:00,RIC-0001-TOP_2026-12-17_17-20-30.jpg,apertura,8.859,medida,,top-v3.1,9.1
+2026-12-17T17:27:04-03:00,RIC-0001-TOP_2026-12-17_17-27-04.jpg,apertura,8.832,medida,,top-v3.1,9.1
+2026-12-17T17:33:45-03:00,RIC-0001-TOP_2026-12-17_17-33-45.jpg,apertura,0.0,medida,el mango quedo 6.6px fuera de su recorrido | en el tope de cerrada (la recta da -0.266): se informa 0,top-v3.1,0.0
+2026-12-17T17:40:24-03:00,RIC-0001-TOP_2026-12-17_17-40-24.jpg,apertura,8.714,medida,,top-v3.1,9.0
+2026-12-17T17:47:04-03:00,RIC-0001-TOP_2026-12-17_17-47-04.jpg,apertura,8.188,medida,el mango quedo 4.7px fuera de su recorrido,top-v3.1,8.6
+2026-12-17T17:53:54-03:00,RIC-0001-TOP_2026-12-17_17-53-54.jpg,apertura,8.189,medida,,top-v3.1,8.6
+2026-12-17T18:00:30-03:00,RIC-0001-TOP_2026-12-17_18-00-30.jpg,apertura,8.246,medida,,top-v3.1,8.4
+2026-12-17T18:07:03-03:00,RIC-0001-TOP_2026-12-17_18-07-03.jpg,apertura,8.868,medida,,top-v3.1,9.1
+2026-12-17T18:13:54-03:00,RIC-0001-TOP_2026-12-17_18-13-54.jpg,apertura,8.899,medida,,top-v3.1,9.1
+2026-12-17T18:20:24-03:00,RIC-0001-TOP_2026-12-17_18-20-24.jpg,apertura,8.915,medida,el mango quedo 7.8px fuera de su recorrido,top-v3.1,9.5
+2026-12-17T18:27:04-03:00,RIC-0001-TOP_2026-12-17_18-27-04.jpg,apertura,8.987,medida,el mango quedo 7.7px fuera de su recorrido,top-v3.1,9.4
+2026-12-17T18:40:26-03:00,RIC-0001-TOP_2026-12-17_18-40-26.jpg,apertura,8.961,medida,,top-v3.1,9.4
+2026-12-17T18:47:04-03:00,RIC-0001-TOP_2026-12-17_18-47-04.jpg,apertura,8.288,medida,,top-v3.1,8.6
+2026-12-17T18:53:50-03:00,RIC-0001-TOP_2026-12-17_18-53-50.jpg,apertura,8.206,medida,,top-v3.1,8.5
+2026-12-17T19:00:33-03:00,RIC-0001-TOP_2026-12-17_19-00-33.jpg,apertura,8.283,medida,el mango quedo 4.6px fuera de su recorrido,top-v3.1,8.7
+2026-12-17T19:07:13-03:00,RIC-0001-TOP_2026-12-17_19-07-13.jpg,apertura,8.279,medida,,top-v3.1,8.5
+2026-12-17T19:13:45-03:00,RIC-0001-TOP_2026-12-17_19-13-45.jpg,apertura,8.227,medida,,top-v3.1,8.3
+2026-12-17T19:20:29-03:00,RIC-0001-TOP_2026-12-17_19-20-29.jpg,apertura,8.256,medida,,top-v3.1,8.5
+2026-12-17T19:27:08-03:00,RIC-0001-TOP_2026-12-17_19-27-08.jpg,apertura,8.249,medida,el mango quedo 6.4px fuera de su recorrido,top-v3.1,8.6
+2026-12-17T19:34:19-03:00,RIC-0001-TOP_2026-12-17_19-34-19.jpg,apertura,8.265,medida,el mango quedo 7.2px fuera de su recorrido,top-v3.1,8.7
+2026-12-17T19:40:25-03:00,RIC-0001-TOP_2026-12-17_19-40-25.jpg,apertura,8.151,medida,,top-v3.1,8.4
+2026-12-17T19:47:09-03:00,RIC-0001-TOP_2026-12-17_19-47-09.jpg,apertura,8.255,medida,el mango quedo 4.2px fuera de su recorrido,top-v3.1,8.6
+2026-12-17T19:53:47-03:00,RIC-0001-TOP_2026-12-17_19-53-47.jpg,apertura,8.273,medida,,top-v3.1,8.5
+2026-12-17T20:00:26-03:00,RIC-0001-TOP_2026-12-17_20-00-26.jpg,apertura,8.261,medida,el mango quedo 5.6px fuera de su recorrido,top-v3.1,8.6
+2026-12-17T20:07:12-03:00,RIC-0001-TOP_2026-12-17_20-07-12.jpg,apertura,8.228,medida,,top-v3.1,8.5
+2026-12-17T20:13:53-03:00,RIC-0001-TOP_2026-12-17_20-13-53.jpg,apertura,7.432,medida,el mango quedo 6.0px fuera de su recorrido,top-v3.1,7.8
+2026-12-17T20:20:27-03:00,RIC-0001-TOP_2026-12-17_20-20-27.jpg,apertura,7.396,medida,,top-v3.1,7.4
+2026-12-17T20:27:08-03:00,RIC-0001-TOP_2026-12-17_20-27-08.jpg,apertura,8.533,medida,el mango quedo 4.1px fuera de su recorrido,top-v3.1,8.7
+2026-12-17T20:33:48-03:00,RIC-0001-TOP_2026-12-17_20-33-48.jpg,apertura,8.587,medida,el mango quedo 4.8px fuera de su recorrido,top-v3.1,9.0
