@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-19T17:14:45-03:00",
+ "corrida": "2026-12-19T20:00:40-03:00",
  "fecha": "2026-12-19",
  "camaras": {
   "top": {
@@ -13,9 +13,9 @@
    "procesadas": 5
   },
   "amp": {
-   "nexlab": 5,
-   "ultima_foto": "2026-12-19T13:38:14-03:00",
-   "procesadas": 5
+   "nexlab": 10,
+   "ultima_foto": "2026-12-19T19:44:40-03:00",
+   "procesadas": 10
   }
  },
  "avisos": []
