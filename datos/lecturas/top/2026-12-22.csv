@@ -1,0 +1,8 @@
+t,archivo,variable,valor,estado,detalle,version,nexlab
+2026-12-22T00:01:41-03:00,RIC-0001-TOP_2026-12-22_00-01-41.jpg,apertura,7.36,medida,,top-v3.1,
+2026-12-22T00:08:22-03:00,RIC-0001-TOP_2026-12-22_00-08-22.jpg,apertura,7.376,medida,,top-v3.1,
+2026-12-22T00:15:01-03:00,RIC-0001-TOP_2026-12-22_00-15-01.jpg,apertura,7.41,medida,,top-v3.1,
+2026-12-22T00:28:21-03:00,RIC-0001-TOP_2026-12-22_00-28-21.jpg,apertura,7.335,medida,,top-v3.1,
+2026-12-22T00:35:00-03:00,RIC-0001-TOP_2026-12-22_00-35-00.jpg,apertura,6.822,medida,,top-v3.1,
+2026-12-22T00:41:41-03:00,RIC-0001-TOP_2026-12-22_00-41-41.jpg,apertura,0.0,medida,el mango quedo 7.8px fuera de su recorrido | en el tope de cerrada (la recta da -0.262): se informa 0,top-v3.1,
+2026-12-22T00:55:01-03:00,RIC-0001-TOP_2026-12-22_00-55-01.jpg,apertura,,mango_no_visible,"no se ve el mango verde sobre su recorrido (por ejemplo, el operario lo esta tapando con la mano)",top-v3.1,
