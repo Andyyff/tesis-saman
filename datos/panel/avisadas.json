@@ -159,5 +159,12 @@
 "2026-12-21|fotos:left",
 "2026-12-21|fotos:top",
 "2026-12-21|temp:21:30",
-"2026-12-21|temp:22:40"
+"2026-12-21|temp:22:40",
+"2026-12-22|errores:left.momento",
+"2026-12-22|errores:left.momento_a",
+"2026-12-22|fotos:top",
+"2026-12-22|left: no se pudo bajar RIC-0001-LEFT_2026-12-22_03-57-01.jpg: HTTPSConnectionPool(host='sam-240101.s3.sa-east-1.amazonaws.com', port=443): Read timed out. (read timeout=60)",
+"2026-12-22|temp:00:50",
+"2026-12-22|temp:01:30",
+"2026-12-22|temp:06:30"
 ]

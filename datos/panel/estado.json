@@ -1,22 +1,24 @@
 {
- "corrida": "2026-12-22T00:53:43-03:00",
+ "corrida": "2026-12-22T08:30:00-03:00",
  "fecha": "2026-12-22",
  "camaras": {
   "top": {
-   "nexlab": 7,
-   "ultima_foto": "2026-12-22T00:55:01-03:00",
-   "procesadas": 7
+   "nexlab": 29,
+   "ultima_foto": "2026-12-22T07:55:06-03:00",
+   "procesadas": 29
   },
   "left": {
-   "nexlab": 9,
-   "ultima_foto": "2026-12-22T00:55:22-03:00",
-   "procesadas": 9
+   "nexlab": 75,
+   "ultima_foto": "2026-12-22T08:15:20-03:00",
+   "procesadas": 74
   },
   "amp": {
-   "nexlab": 6,
-   "ultima_foto": "2026-12-22T00:55:41-03:00",
-   "procesadas": 6
+   "nexlab": 49,
+   "ultima_foto": "2026-12-22T08:29:00-03:00",
+   "procesadas": 49
   }
  },
- "avisos": []
+ "avisos": [
+  "left: no se pudo bajar RIC-0001-LEFT_2026-12-22_03-57-01.jpg: HTTPSConnectionPool(host='sam-240101.s3.sa-east-1.amazonaws.com', port=443): Read timed out. (read timeout=60)"
+ ]
 }
