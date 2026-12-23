@@ -175,7 +175,13 @@
 "2026-12-22|temp:00:50",
 "2026-12-22|temp:01:30",
 "2026-12-22|temp:06:30",
+"2026-12-23|atraso:left.angulo",
 "2026-12-23|atraso:left.distancia_a",
+"2026-12-23|atraso:left.distancia_b",
+"2026-12-23|atraso:left.momento",
+"2026-12-23|atraso:left.momento_a",
+"2026-12-23|atraso:left.momento_b",
+"2026-12-23|atraso:top.apertura",
 "2026-12-23|fotos:amp",
 "2026-12-23|fotos:left",
 "2026-12-23|fotos:top"

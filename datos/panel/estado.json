@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-23T10:40:07-03:00",
+ "corrida": "2026-12-23T16:56:19-03:00",
  "fecha": "2026-12-23",
  "camaras": {
   "top": {
@@ -8,14 +8,14 @@
    "procesadas": 1
   },
   "left": {
-   "nexlab": 31,
-   "ultima_foto": "2026-12-23T09:55:59-03:00",
-   "procesadas": 31
+   "nexlab": 35,
+   "ultima_foto": "2026-12-23T14:29:13-03:00",
+   "procesadas": 35
   },
   "amp": {
-   "nexlab": 71,
-   "ultima_foto": "2026-12-23T10:23:18-03:00",
-   "procesadas": 71
+   "nexlab": 103,
+   "ultima_foto": "2026-12-23T16:56:16-03:00",
+   "procesadas": 103
   }
  },
  "avisos": []
