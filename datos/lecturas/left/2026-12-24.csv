@@ -1,0 +1,13 @@
+t,archivo,variable,valor,estado,detalle,version,nexlab
+2026-12-24T01:09:13-03:00,RIC-0001-LEFT_2026-12-24_01-09-13.jpg,angulo,75.01,medida,perilla no detectada: se usa su posicion fija | ficha magenta de arriba no detectada: se usa su posicion fija,left-v4,
+2026-12-24T01:09:13-03:00,RIC-0001-LEFT_2026-12-24_01-09-13.jpg,distancia_a,,sin_pesa,"se descarto un hueco en la rosca a t=308: no hay nada claro ahi, es fondo oscuro detras de la barra | la rosca se ve continua de punta a punta: no hay pesa montada",left-v4,
+2026-12-24T01:09:13-03:00,RIC-0001-LEFT_2026-12-24_01-09-13.jpg,distancia_b,87.4,medida,,left-v4,
+2026-12-24T01:09:13-03:00,RIC-0001-LEFT_2026-12-24_01-09-13.jpg,momento,,peso_desconocido,falta el peso × distancia de una varilla,left-v4,
+2026-12-24T01:09:13-03:00,RIC-0001-LEFT_2026-12-24_01-09-13.jpg,momento_a,0.0,medida,varilla sin pesa,left-v4,
+2026-12-24T01:09:13-03:00,RIC-0001-LEFT_2026-12-24_01-09-13.jpg,momento_b,,peso_desconocido,no se reconoce el color de la pesa (otro),left-v4,
+2026-12-24T03:02:39-03:00,RIC-0001-LEFT_2026-12-24_03-02-39.jpg,angulo,78.67,medida,,left-v4,
+2026-12-24T03:02:39-03:00,RIC-0001-LEFT_2026-12-24_03-02-39.jpg,distancia_a,,varilla_no_encontrada,no se encontro una recta con textura de rosca creible,left-v4,
+2026-12-24T03:02:39-03:00,RIC-0001-LEFT_2026-12-24_03-02-39.jpg,distancia_b,,pesa_no_encontrada,"descartado un objeto a t=246: tapa solo el 15 % de la barra, esta detras o al costado, no ensartado en ella | descartado un objeto a t=278: tapa solo el 0 % de la barra, esta detras o al costado, no ensartado en ella | sin ficha verde: el origen se toma en la punta fisica de la barra | no se detecto pesa sobre esta barra: hay eje e inclinacion, no hay distancia",left-v4,
+2026-12-24T03:02:39-03:00,RIC-0001-LEFT_2026-12-24_03-02-39.jpg,momento,,varilla_no_encontrada,falta el peso × distancia de una varilla,left-v4,
+2026-12-24T03:02:39-03:00,RIC-0001-LEFT_2026-12-24_03-02-39.jpg,momento_a,,varilla_no_encontrada,,left-v4,
+2026-12-24T03:02:39-03:00,RIC-0001-LEFT_2026-12-24_03-02-39.jpg,momento_b,,pesa_no_encontrada,,left-v4,

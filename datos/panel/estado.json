@@ -1,21 +1,21 @@
 {
- "corrida": "2026-12-23T21:16:23-03:00",
- "fecha": "2026-12-23",
+ "corrida": "2026-12-24T03:09:18-03:00",
+ "fecha": "2026-12-24",
  "camaras": {
   "top": {
-   "nexlab": 1,
-   "ultima_foto": "2026-12-23T09:35:31-03:00",
-   "procesadas": 1
+   "nexlab": 2,
+   "ultima_foto": "2026-12-24T02:35:42-03:00",
+   "procesadas": 2
   },
   "left": {
-   "nexlab": 35,
-   "ultima_foto": "2026-12-23T14:29:13-03:00",
-   "procesadas": 35
+   "nexlab": 2,
+   "ultima_foto": "2026-12-24T03:02:39-03:00",
+   "procesadas": 2
   },
   "amp": {
-   "nexlab": 127,
-   "ultima_foto": "2026-12-23T21:16:14-03:00",
-   "procesadas": 127
+   "nexlab": 22,
+   "ultima_foto": "2026-12-24T03:02:56-03:00",
+   "procesadas": 22
   }
  },
  "avisos": []
