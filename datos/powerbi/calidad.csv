@@ -1296,9 +1296,9 @@ fecha,variable,cobertura,coincide_con_nexlab,saltos,estado_dia
 2026-12-26,left.distancia_a,,,0,ok
 2026-12-26,left.distancia_b,,,0,ok
 2026-12-26,left.angulo,,,0,ok
-2026-12-26,amp.f1,,,0,ok
-2026-12-26,amp.f2,,,0,ok
-2026-12-26,amp.f3,,,0,ok
+2026-12-26,amp.f1,,1.0,0,ok
+2026-12-26,amp.f2,,1.0,0,ok
+2026-12-26,amp.f3,,1.0,0,ok
 2026-12-26,clima.temperatura,,,0,ok
 2026-12-26,clima.humedad,,,0,ok
 2026-12-26,clima.temp_entrada,,,0,ok
