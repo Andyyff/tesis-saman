@@ -245,3 +245,93 @@ t,archivo,variable,valor,estado,detalle,version,nexlab
 2026-12-26T09:45:48-03:00,RIC-0001-AMP_2026-12-26_09-45-48.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
 2026-12-26T09:45:48-03:00,RIC-0001-AMP_2026-12-26_09-45-48.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
 2026-12-26T09:45:48-03:00,RIC-0001-AMP_2026-12-26_09-45-48.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2026-12-26T10:04:20-03:00,RIC-0001-AMP_2026-12-26_10-04-20.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T10:04:20-03:00,RIC-0001-AMP_2026-12-26_10-04-20.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:04:20-03:00,RIC-0001-AMP_2026-12-26_10-04-20.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:10:57-03:00,RIC-0001-AMP_2026-12-26_10-10-57.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T10:10:57-03:00,RIC-0001-AMP_2026-12-26_10-10-57.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:10:57-03:00,RIC-0001-AMP_2026-12-26_10-10-57.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:17:37-03:00,RIC-0001-AMP_2026-12-26_10-17-37.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T10:17:37-03:00,RIC-0001-AMP_2026-12-26_10-17-37.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:17:37-03:00,RIC-0001-AMP_2026-12-26_10-17-37.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:24:21-03:00,RIC-0001-AMP_2026-12-26_10-24-21.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T10:24:21-03:00,RIC-0001-AMP_2026-12-26_10-24-21.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:24:21-03:00,RIC-0001-AMP_2026-12-26_10-24-21.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:30:59-03:00,RIC-0001-AMP_2026-12-26_10-30-59.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T10:30:59-03:00,RIC-0001-AMP_2026-12-26_10-30-59.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:30:59-03:00,RIC-0001-AMP_2026-12-26_10-30-59.jpg,f3,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T10:44:14-03:00,RIC-0001-AMP_2026-12-26_10-44-14.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T10:44:14-03:00,RIC-0001-AMP_2026-12-26_10-44-14.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:44:14-03:00,RIC-0001-AMP_2026-12-26_10-44-14.jpg,f3,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T10:51:00-03:00,RIC-0001-AMP_2026-12-26_10-51-00.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T10:51:00-03:00,RIC-0001-AMP_2026-12-26_10-51-00.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T10:51:00-03:00,RIC-0001-AMP_2026-12-26_10-51-00.jpg,f3,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:10:58-03:00,RIC-0001-AMP_2026-12-26_11-10-58.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:10:58-03:00,RIC-0001-AMP_2026-12-26_11-10-58.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:10:58-03:00,RIC-0001-AMP_2026-12-26_11-10-58.jpg,f3,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:18:11-03:00,RIC-0001-AMP_2026-12-26_11-18-11.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:18:11-03:00,RIC-0001-AMP_2026-12-26_11-18-11.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:18:11-03:00,RIC-0001-AMP_2026-12-26_11-18-11.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:24:22-03:00,RIC-0001-AMP_2026-12-26_11-24-22.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:24:22-03:00,RIC-0001-AMP_2026-12-26_11-24-22.jpg,f2,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:24:22-03:00,RIC-0001-AMP_2026-12-26_11-24-22.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:31:00-03:00,RIC-0001-AMP_2026-12-26_11-31-00.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:31:00-03:00,RIC-0001-AMP_2026-12-26_11-31-00.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:31:00-03:00,RIC-0001-AMP_2026-12-26_11-31-00.jpg,f3,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:39:08-03:00,RIC-0001-AMP_2026-12-26_11-39-08.jpg,f1,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:39:08-03:00,RIC-0001-AMP_2026-12-26_11-39-08.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:39:08-03:00,RIC-0001-AMP_2026-12-26_11-39-08.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:44:22-03:00,RIC-0001-AMP_2026-12-26_11-44-22.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:44:22-03:00,RIC-0001-AMP_2026-12-26_11-44-22.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:44:22-03:00,RIC-0001-AMP_2026-12-26_11-44-22.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:51:03-03:00,RIC-0001-AMP_2026-12-26_11-51-03.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:51:03-03:00,RIC-0001-AMP_2026-12-26_11-51-03.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:51:03-03:00,RIC-0001-AMP_2026-12-26_11-51-03.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:57:43-03:00,RIC-0001-AMP_2026-12-26_11-57-43.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T11:57:43-03:00,RIC-0001-AMP_2026-12-26_11-57-43.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T11:57:43-03:00,RIC-0001-AMP_2026-12-26_11-57-43.jpg,f3,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:04:24-03:00,RIC-0001-AMP_2026-12-26_12-04-24.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:04:24-03:00,RIC-0001-AMP_2026-12-26_12-04-24.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T12:04:24-03:00,RIC-0001-AMP_2026-12-26_12-04-24.jpg,f3,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:17:43-03:00,RIC-0001-AMP_2026-12-26_12-17-43.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:17:43-03:00,RIC-0001-AMP_2026-12-26_12-17-43.jpg,f2,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:17:43-03:00,RIC-0001-AMP_2026-12-26_12-17-43.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T12:24:22-03:00,RIC-0001-AMP_2026-12-26_12-24-22.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:24:22-03:00,RIC-0001-AMP_2026-12-26_12-24-22.jpg,f2,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:24:22-03:00,RIC-0001-AMP_2026-12-26_12-24-22.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T12:31:04-03:00,RIC-0001-AMP_2026-12-26_12-31-04.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:31:04-03:00,RIC-0001-AMP_2026-12-26_12-31-04.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T12:31:04-03:00,RIC-0001-AMP_2026-12-26_12-31-04.jpg,f3,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:44:40-03:00,RIC-0001-AMP_2026-12-26_12-44-40.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T12:44:40-03:00,RIC-0001-AMP_2026-12-26_12-44-40.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T12:44:40-03:00,RIC-0001-AMP_2026-12-26_12-44-40.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T13:10:58-03:00,RIC-0001-AMP_2026-12-26_13-10-58.jpg,f1,,no_valido_alineacion,,amp-v11,
+2026-12-26T13:10:58-03:00,RIC-0001-AMP_2026-12-26_13-10-58.jpg,f2,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T13:10:58-03:00,RIC-0001-AMP_2026-12-26_13-10-58.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T13:17:38-03:00,RIC-0001-AMP_2026-12-26_13-17-38.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T13:17:38-03:00,RIC-0001-AMP_2026-12-26_13-17-38.jpg,f2,,no_valido_alineacion,,amp-v11,
+2026-12-26T13:17:38-03:00,RIC-0001-AMP_2026-12-26_13-17-38.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T13:24:21-03:00,RIC-0001-AMP_2026-12-26_13-24-21.jpg,f1,,no_valido_alineacion,,amp-v11,
+2026-12-26T13:24:21-03:00,RIC-0001-AMP_2026-12-26_13-24-21.jpg,f2,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T13:24:21-03:00,RIC-0001-AMP_2026-12-26_13-24-21.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T13:44:20-03:00,RIC-0001-AMP_2026-12-26_13-44-20.jpg,f1,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T13:44:20-03:00,RIC-0001-AMP_2026-12-26_13-44-20.jpg,f2,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T13:44:20-03:00,RIC-0001-AMP_2026-12-26_13-44-20.jpg,f3,,no_valido_alineacion,,amp-v11,
+2026-12-26T13:51:07-03:00,RIC-0001-AMP_2026-12-26_13-51-07.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-26T13:51:07-03:00,RIC-0001-AMP_2026-12-26_13-51-07.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-26T13:51:07-03:00,RIC-0001-AMP_2026-12-26_13-51-07.jpg,f3,0.0,medida,V8_CONSENSO | punto decimal corregido por la regla del display,amp-v11,
+2026-12-26T14:10:59-03:00,RIC-0001-AMP_2026-12-26_14-10-59.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-26T14:10:59-03:00,RIC-0001-AMP_2026-12-26_14-10-59.jpg,f2,0.0,medida,V5,amp-v11,
+2026-12-26T14:10:59-03:00,RIC-0001-AMP_2026-12-26_14-10-59.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-26T14:17:44-03:00,RIC-0001-AMP_2026-12-26_14-17-44.jpg,f1,,no_valido_alineacion,,amp-v11,
+2026-12-26T14:17:44-03:00,RIC-0001-AMP_2026-12-26_14-17-44.jpg,f2,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T14:17:44-03:00,RIC-0001-AMP_2026-12-26_14-17-44.jpg,f3,,no_valido_alineacion,,amp-v11,0.0
+2026-12-26T14:31:15-03:00,RIC-0001-AMP_2026-12-26_14-31-15.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2026-12-26T14:31:15-03:00,RIC-0001-AMP_2026-12-26_14-31-15.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2026-12-26T14:31:15-03:00,RIC-0001-AMP_2026-12-26_14-31-15.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-26T14:37:46-03:00,RIC-0001-AMP_2026-12-26_14-37-46.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-26T14:37:46-03:00,RIC-0001-AMP_2026-12-26_14-37-46.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2026-12-26T14:37:46-03:00,RIC-0001-AMP_2026-12-26_14-37-46.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2026-12-26T14:44:25-03:00,RIC-0001-AMP_2026-12-26_14-44-25.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2026-12-26T14:44:25-03:00,RIC-0001-AMP_2026-12-26_14-44-25.jpg,f2,0.0,medida,V5,amp-v11,0.0
+2026-12-26T14:44:25-03:00,RIC-0001-AMP_2026-12-26_14-44-25.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
