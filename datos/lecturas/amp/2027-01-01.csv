@@ -272,3 +272,90 @@ t,archivo,variable,valor,estado,detalle,version,nexlab
 2027-01-01T13:26:10-03:00,RIC-0001-AMP_2027-01-01_13-26-10.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
 2027-01-01T13:26:10-03:00,RIC-0001-AMP_2027-01-01_13-26-10.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
 2027-01-01T13:26:10-03:00,RIC-0001-AMP_2027-01-01_13-26-10.jpg,f3,0.0,medida,V8_CONSENSO | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T13:46:13-03:00,RIC-0001-AMP_2027-01-01_13-46-13.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T13:46:13-03:00,RIC-0001-AMP_2027-01-01_13-46-13.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T13:46:13-03:00,RIC-0001-AMP_2027-01-01_13-46-13.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T13:59:36-03:00,RIC-0001-AMP_2027-01-01_13-59-36.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T13:59:36-03:00,RIC-0001-AMP_2027-01-01_13-59-36.jpg,f2,0.0,medida,V5,amp-v11,
+2027-01-01T13:59:36-03:00,RIC-0001-AMP_2027-01-01_13-59-36.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T14:12:55-03:00,RIC-0001-AMP_2027-01-01_14-12-55.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T14:12:55-03:00,RIC-0001-AMP_2027-01-01_14-12-55.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T14:12:55-03:00,RIC-0001-AMP_2027-01-01_14-12-55.jpg,f3,0.0,medida,V8_CONSENSO | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T14:32:46-03:00,RIC-0001-AMP_2027-01-01_14-32-46.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T14:32:46-03:00,RIC-0001-AMP_2027-01-01_14-32-46.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T14:32:46-03:00,RIC-0001-AMP_2027-01-01_14-32-46.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T14:46:47-03:00,RIC-0001-AMP_2027-01-01_14-46-47.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T14:46:47-03:00,RIC-0001-AMP_2027-01-01_14-46-47.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T14:46:47-03:00,RIC-0001-AMP_2027-01-01_14-46-47.jpg,f3,0.0,medida,V8_CONSENSO | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T15:09:29-03:00,RIC-0001-AMP_2027-01-01_15-09-29.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:09:29-03:00,RIC-0001-AMP_2027-01-01_15-09-29.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T15:09:29-03:00,RIC-0001-AMP_2027-01-01_15-09-29.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:15:02-03:00,RIC-0001-AMP_2027-01-01_15-15-02.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:15:02-03:00,RIC-0001-AMP_2027-01-01_15-15-02.jpg,f2,0.0,medida,V5,amp-v11,
+2027-01-01T15:15:02-03:00,RIC-0001-AMP_2027-01-01_15-15-02.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:21:08-03:00,RIC-0001-AMP_2027-01-01_15-21-08.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:21:08-03:00,RIC-0001-AMP_2027-01-01_15-21-08.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T15:21:08-03:00,RIC-0001-AMP_2027-01-01_15-21-08.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:27:57-03:00,RIC-0001-AMP_2027-01-01_15-27-57.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:27:57-03:00,RIC-0001-AMP_2027-01-01_15-27-57.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T15:27:57-03:00,RIC-0001-AMP_2027-01-01_15-27-57.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:39:31-03:00,RIC-0001-AMP_2027-01-01_15-39-31.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:39:31-03:00,RIC-0001-AMP_2027-01-01_15-39-31.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T15:39:31-03:00,RIC-0001-AMP_2027-01-01_15-39-31.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:52:59-03:00,RIC-0001-AMP_2027-01-01_15-52-59.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T15:52:59-03:00,RIC-0001-AMP_2027-01-01_15-52-59.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T15:52:59-03:00,RIC-0001-AMP_2027-01-01_15-52-59.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T16:00:21-03:00,RIC-0001-AMP_2027-01-01_16-00-21.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T16:00:21-03:00,RIC-0001-AMP_2027-01-01_16-00-21.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T16:00:21-03:00,RIC-0001-AMP_2027-01-01_16-00-21.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T16:06:15-03:00,RIC-0001-AMP_2027-01-01_16-06-15.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T16:06:15-03:00,RIC-0001-AMP_2027-01-01_16-06-15.jpg,f2,0.0,medida,V5,amp-v11,
+2027-01-01T16:06:15-03:00,RIC-0001-AMP_2027-01-01_16-06-15.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T16:12:55-03:00,RIC-0001-AMP_2027-01-01_16-12-55.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T16:12:55-03:00,RIC-0001-AMP_2027-01-01_16-12-55.jpg,f2,0.0,medida,V5,amp-v11,
+2027-01-01T16:12:55-03:00,RIC-0001-AMP_2027-01-01_16-12-55.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T16:21:11-03:00,RIC-0001-AMP_2027-01-01_16-21-11.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T16:21:11-03:00,RIC-0001-AMP_2027-01-01_16-21-11.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T16:21:11-03:00,RIC-0001-AMP_2027-01-01_16-21-11.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T16:26:14-03:00,RIC-0001-AMP_2027-01-01_16-26-14.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T16:26:14-03:00,RIC-0001-AMP_2027-01-01_16-26-14.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T16:26:14-03:00,RIC-0001-AMP_2027-01-01_16-26-14.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T16:59:57-03:00,RIC-0001-AMP_2027-01-01_16-59-57.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T16:59:57-03:00,RIC-0001-AMP_2027-01-01_16-59-57.jpg,f2,0.0,medida,V5,amp-v11,
+2027-01-01T16:59:57-03:00,RIC-0001-AMP_2027-01-01_16-59-57.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T17:20:15-03:00,RIC-0001-AMP_2027-01-01_17-20-15.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T17:20:15-03:00,RIC-0001-AMP_2027-01-01_17-20-15.jpg,f2,0.0,medida,V5,amp-v11,
+2027-01-01T17:20:15-03:00,RIC-0001-AMP_2027-01-01_17-20-15.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T17:39:31-03:00,RIC-0001-AMP_2027-01-01_17-39-31.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T17:39:31-03:00,RIC-0001-AMP_2027-01-01_17-39-31.jpg,f2,0.0,medida,V5,amp-v11,0.0
+2027-01-01T17:39:31-03:00,RIC-0001-AMP_2027-01-01_17-39-31.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T17:46:09-03:00,RIC-0001-AMP_2027-01-01_17-46-09.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T17:46:09-03:00,RIC-0001-AMP_2027-01-01_17-46-09.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T17:46:09-03:00,RIC-0001-AMP_2027-01-01_17-46-09.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T18:12:51-03:00,RIC-0001-AMP_2027-01-01_18-12-51.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T18:12:51-03:00,RIC-0001-AMP_2027-01-01_18-12-51.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T18:12:51-03:00,RIC-0001-AMP_2027-01-01_18-12-51.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T18:39:38-03:00,RIC-0001-AMP_2027-01-01_18-39-38.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T18:39:38-03:00,RIC-0001-AMP_2027-01-01_18-39-38.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T18:39:38-03:00,RIC-0001-AMP_2027-01-01_18-39-38.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T18:46:10-03:00,RIC-0001-AMP_2027-01-01_18-46-10.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T18:46:10-03:00,RIC-0001-AMP_2027-01-01_18-46-10.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T18:46:10-03:00,RIC-0001-AMP_2027-01-01_18-46-10.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T18:52:52-03:00,RIC-0001-AMP_2027-01-01_18-52-52.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T18:52:52-03:00,RIC-0001-AMP_2027-01-01_18-52-52.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T18:52:52-03:00,RIC-0001-AMP_2027-01-01_18-52-52.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T18:59:45-03:00,RIC-0001-AMP_2027-01-01_18-59-45.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T18:59:45-03:00,RIC-0001-AMP_2027-01-01_18-59-45.jpg,f2,0.0,medida,V5,amp-v11,
+2027-01-01T18:59:45-03:00,RIC-0001-AMP_2027-01-01_18-59-45.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T19:06:14-03:00,RIC-0001-AMP_2027-01-01_19-06-14.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T19:06:14-03:00,RIC-0001-AMP_2027-01-01_19-06-14.jpg,f2,0.0,medida,V5,amp-v11,
+2027-01-01T19:06:14-03:00,RIC-0001-AMP_2027-01-01_19-06-14.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T19:19:28-03:00,RIC-0001-AMP_2027-01-01_19-19-28.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T19:19:28-03:00,RIC-0001-AMP_2027-01-01_19-19-28.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T19:19:28-03:00,RIC-0001-AMP_2027-01-01_19-19-28.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T19:26:10-03:00,RIC-0001-AMP_2027-01-01_19-26-10.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T19:26:10-03:00,RIC-0001-AMP_2027-01-01_19-26-10.jpg,f2,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,
+2027-01-01T19:26:10-03:00,RIC-0001-AMP_2027-01-01_19-26-10.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T19:34:42-03:00,RIC-0001-AMP_2027-01-01_19-34-42.jpg,f1,0.0,medida,V5 | punto decimal corregido por la regla del display,amp-v11,0.0
+2027-01-01T19:34:42-03:00,RIC-0001-AMP_2027-01-01_19-34-42.jpg,f2,0.0,medida,V5,amp-v11,
+2027-01-01T19:34:42-03:00,RIC-0001-AMP_2027-01-01_19-34-42.jpg,f3,0.0,medida,V6_META>=0.925 | punto decimal corregido por la regla del display,amp-v11,0.0

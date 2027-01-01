@@ -1,11 +1,11 @@
 {
- "corrida": "2027-01-01T13:38:33-03:00",
+ "corrida": "2027-01-01T19:42:24-03:00",
  "fecha": "2027-01-01",
  "camaras": {
   "top": {
-   "nexlab": 14,
-   "ultima_foto": "2027-01-01T13:32:15-03:00",
-   "procesadas": 14
+   "nexlab": 35,
+   "ultima_foto": "2027-01-01T18:05:51-03:00",
+   "procesadas": 35
   },
   "left": {
    "nexlab": 0,
@@ -13,9 +13,9 @@
    "procesadas": 0
   },
   "amp": {
-   "nexlab": 91,
-   "ultima_foto": "2027-01-01T13:26:10-03:00",
-   "procesadas": 91
+   "nexlab": 120,
+   "ultima_foto": "2027-01-01T19:34:42-03:00",
+   "procesadas": 120
   }
  },
  "avisos": []
