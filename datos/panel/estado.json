@@ -1,22 +1,24 @@
 {
- "corrida": "2027-01-01T19:42:24-03:00",
- "fecha": "2027-01-01",
+ "corrida": "2027-01-02T00:25:49-03:00",
+ "fecha": "2027-01-02",
  "camaras": {
-  "top": {
-   "nexlab": 35,
-   "ultima_foto": "2027-01-01T18:05:51-03:00",
-   "procesadas": 35
-  },
   "left": {
    "nexlab": 0,
    "ultima_foto": null,
    "procesadas": 0
   },
   "amp": {
-   "nexlab": 120,
-   "ultima_foto": "2027-01-01T19:34:42-03:00",
-   "procesadas": 120
+   "nexlab": 3,
+   "ultima_foto": "2027-01-02T00:19:51-03:00",
+   "procesadas": 3
+  },
+  "top": {
+   "nexlab": null,
+   "ultima_foto": null,
+   "procesadas": 0
   }
  },
- "avisos": []
+ "avisos": [
+  "top: no se pudo leer Nexlab (HTTPConnectionPool(host='sam-analysis.nexlab.com.uy', port=80): Read timed out. (read timeout=60)); se usan las lecturas ya guardadas"
+ ]
 }
