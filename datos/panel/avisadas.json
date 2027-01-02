@@ -246,6 +246,7 @@
 "2027-01-01|atraso:top.apertura",
 "2027-01-01|fotos:left",
 "2027-01-01|fotos:top",
+"2027-01-02|atraso:left.angulo",
 "2027-01-02|fotos:left",
 "2027-01-02|fotos:top",
 "2027-01-02|top: no se pudo leer Nexlab (HTTPConnectionPool(host='sam-analysis.nexlab.com.uy', port=80): Read timed out. (read timeout=60)); se usan las lecturas ya guardadas"
